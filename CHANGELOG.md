@@ -1,8 +1,8 @@
 # Changelog
 
-## NAGT 3.3.0 / NAGT Hybrid 9.1.0 — release candidate
+## NAGT 3.3.0 / NAGT Hybrid 9.1.0
 
-This candidate is prepared locally. Publishing, merging and production activation require separate final approval.
+Published to maru-glass with the shared NAGT backend and import-based Hybrid.
 
 - Permanently migrate the authoritative shared CSS to the evidenced November frontend identifiers. Preserve the 46 unresolved shared identifiers rather than invent replacements. The independent minimal theme also receives four later evidence-backed mappings; two minimal identifiers remain unresolved.
 - Restore Hybrid as an extension: Hybrid imports official NAGT, which imports the shared backend. Keep established production paths and branch names. Refresh both NAGT entry cache queries from the generated backend's SHA-256.

@@ -5,21 +5,22 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const cp = require('node:child_process');
-const crypto = require('node:crypto');
 const { pathToFileURL } = require('node:url');
-const { applyPersonalControls } = require('../../scripts/build.cjs');
-const root = path.resolve(__dirname, '../..');
-const runtime = path.join(root, '.local/integration-tests');
+const { applyPersonalControls, assertSafeOutput } = require('../scripts/build.cjs');
+const root = path.resolve(__dirname, '..');
+const outputRoot = path.join(root,'.local/test-output');
+assertSafeOutput('.local/test-output/sentinel');
+fs.mkdirSync(outputRoot,{recursive:true});
+const runtime = fs.mkdtempSync(path.join(outputRoot,'coverage-'));
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const checks = [];
 function check(name, pass, detail) { checks.push({ name, pass: !!pass, ...(detail === undefined ? {} : { detail }) }); }
-if (process.argv.length !== 2) throw new Error('Usage: node tests/integration/coverage.cjs (no arguments).');
+if (process.argv.length !== 2) throw new Error('Usage: node tests/coverage.cjs (no arguments).');
 
 function panel(css) {
   const match = css.match(/:root\s*\{([\s\S]*?)\n\}/);
   if (!match) throw new Error('Missing public customization panel.');
-  const values = [...match[1].matchAll(/^\s*(--[\w-]+)\s*:\s*([^;]+);/gm)].map(item => [item[1], item[2].trim()]);
+  const values = [...match[1].matchAll(/^[ \t]*(--[\w-]+)[ \t]*:[ \t]*([^\r\n]*?);[ \t]*(?:\/\*[^\r\n]*\*\/[ \t]*)?$/gm)].map(item => [item[1], item[2].trim()]);
   if (new Set(values.map(([name]) => name)).size !== values.length) throw new Error('Repeated customization definition.');
   return Object.fromEntries(values);
 }
@@ -134,14 +135,14 @@ async function main() {
   fs.mkdirSync(runtime, { recursive: true });
   const shared = read('css/v3/naat.v3.css');
   const official = read('NotAnotherGlassTheme.theme.css');
-  const sourceHybrid = read('source/hybrid.css');
-  const personal = JSON.parse(read('.local/nagt-inputs/personal-controls.json'));
+  const sourceHybrid = read('css/v3/hybrid.css');
+  const input = '.local/nagt-inputs/personal-controls.json';
+  const personal = fs.existsSync(path.join(root,input)) ? JSON.parse(read(input)) : {controls:panel(sourceHybrid)};
   const hybrid = applyPersonalControls(sourceHybrid, personal);
   const stripComments = css => css.replace(/\/\*[\s\S]*?\*\//g, '');
   const cleanShared = stripComments(shared);
   check('Shared backend retains exactly15 backdrop-filter declarations', (cleanShared.match(/(?:-webkit-)?backdrop-filter\s*:/g) || []).length === 15);
-  const ownership = JSON.parse(read('migration/control-ownership.json'));
-  const exclusive = ownership.controls.filter(item => item.owner === 'Hybrid').map(item => item.name);
+  const exclusive = Object.keys(panel(sourceHybrid)).filter(name => !Object.hasOwn(panel(official),name));
   check('Shared coverage consumes no Hybrid-exclusive variables', exclusive.length === 7 && exclusive.every(name => !cleanShared.includes(name)));
   check('Game identifier retains the verified lower-case l', cleanShared.includes('.container_Og3lGk.standalone_Og3lGk') && !cleanShared.includes('Og3IGk'));
   check('Hybrid still has all122 customization definitions', Object.keys(panel(hybrid)).length === 122);
@@ -149,12 +150,16 @@ async function main() {
   check('No hardcoded docked-panel width added to Hybrid', !/(?:devtools|right.panel|docked)[^{}]*\{[^}]*\b(?:width|min-width|max-width|inset|right)\s*:/i.test(stripComments(sourceHybrid)));
   await chrome('shared-nagt-coverage', fixture('base', shared, withoutImport(official), panel(official)));
   await chrome('personal-hybrid-coverage', fixture('hybrid', shared, withoutImport(official) + '\n' + withoutImport(hybrid), personal.controls));
-  fs.writeFileSync(path.join(runtime, 'input-hashes.json'), JSON.stringify({ shared: sha(shared), official: sha(official), sourceHybrid: sha(sourceHybrid), personalSnapshot: sha(read('.local/nagt-inputs/personal-controls.json')) }, null, 2) + '\n');
 }
 main().catch(error => check('Integration validation completed without exception', false, String(error.stack || error))).finally(() => {
   fs.mkdirSync(runtime, { recursive: true });
   const result = { scope: 'Fresh synthetic computed-style and native-flex model tests only; not actual Discord/Vencord runtime verification.', pass: checks.length > 0 && checks.every(item => item.pass), checks };
   fs.writeFileSync(path.join(runtime, 'results.json'), JSON.stringify(result, null, 2) + '\n');
-  console.log(JSON.stringify({ pass: result.pass, checks: checks.length, failed: checks.filter(item => !item.pass), results: '.local/integration-tests/results.json' }, null, 2));
+  console.log(JSON.stringify({ pass: result.pass, checks: checks.length, failed: checks.filter(item => !item.pass), ...(!result.pass?{results:runtime}:{}) }, null, 2));
+  if(result.pass) {
+    if(!runtime.startsWith(outputRoot+path.sep)) throw Error('Invalid test cleanup path');
+    fs.rmSync(runtime,{recursive:true,force:true});
+    if(fs.readdirSync(outputRoot).length===0) fs.rmdirSync(outputRoot);
+  }
   if (!result.pass) process.exitCode = 1;
 });

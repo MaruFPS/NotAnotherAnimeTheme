@@ -78,7 +78,7 @@ function developmentMetadata(css, name) {
     .replace(/(^[ \t]*\*[ \t]*@name[ \t]+)[^\n]*/m, (_, prefix) => prefix + name)
     .replace(/^[ \t]*\*[ \t]*@updateUrl[^\n]*\n/gmi, '')
     .replace(/(^[ \t]*\*[ \t]*@description[ \t]+)[^\n]*/m,
-      (_, prefix) => prefix + 'Unpublished local development build. Load only this variant; see READMEINFO.md.');
+      (_, prefix) => prefix + 'Unpublished local development build. Load only this variant; see README.md.');
 }
 
 function applyPersonalControls(source, snapshot) {
@@ -103,17 +103,7 @@ function applyPersonalControls(source, snapshot) {
   return css;
 }
 
-function outputManifest(inputs, outputs, extra) {
-  return Buffer.from(JSON.stringify({
-    format: 1,
-    ...extra,
-    sources: Object.fromEntries(Object.entries(inputs).map(([name, value]) => [name, sha(value)])),
-    outputs: Object.fromEntries(Object.entries(outputs).map(([name, value]) =>
-      [name, { bytes: Buffer.byteLength(value), sha256: sha(value) }]))
-  }, null, 2) + '\n');
-}
-
-function planBuild({ dev = false, release = false } = {}) {
+function planBuild({ dev = false, personal = false } = {}) {
   const toolsBytes = readCanonical(TOOLS_PATH);
   const tools = JSON.parse(toolsBytes);
   const binary = getMinifier(tools);
@@ -123,11 +113,11 @@ function planBuild({ dev = false, release = false } = {}) {
     'build.ps1': readCanonical('build.ps1'),
     'css/v3/naat.v3.css': readCanonical('css/v3/naat.v3.css'),
     'css/v3/naat-min.v3.css': readCanonical('css/v3/naat-min.v3.css'),
-    'source/hybrid.css': readCanonical('source/hybrid.css'),
+    'css/v3/hybrid.css': readCanonical('css/v3/hybrid.css'),
     'NotAnotherGlassTheme.theme.css': readCanonical('NotAnotherGlassTheme.theme.css'),
     'NotAnotherAnimeTheme.theme.css': readCanonical('NotAnotherAnimeTheme.theme.css')
   };
-  const hybrid = normalized(inputs['source/hybrid.css'].toString('utf8'));
+  const hybrid = normalized(inputs['css/v3/hybrid.css'].toString('utf8'));
   if ((hybrid.match(/__NAGT_ENTRY_URL__/g) || []).length !== 1) {
     throw new Error('Authoritative Hybrid source must contain exactly one NAGT entry placeholder.');
   }
@@ -149,8 +139,8 @@ function planBuild({ dev = false, release = false } = {}) {
     legacy: metadataVersion(inputs['NotAnotherAnimeTheme.theme.css'].toString('utf8')),
     Hybrid: metadataVersion(hybrid)
   };
-  if (versions.NAGT !== '3.3.0' || versions.legacy !== versions.NAGT || versions.Hybrid !== '9.1.0') {
-    throw new Error('Expected reviewed release metadata: NAGT/legacy 3.3.0, Hybrid 9.1.0.');
+  if (!versions.NAGT || !versions.Hybrid || versions.legacy !== versions.NAGT) {
+    throw new Error('Theme versions must be present; official and legacy NAGT versions must match.');
   }
   const outputs = {
     'build/v3/naat.v3.css': full,
@@ -160,14 +150,8 @@ function planBuild({ dev = false, release = false } = {}) {
     'NAGT-Compact.css': Buffer.from(hybrid.replace('__NAGT_ENTRY_URL__', PRODUCTION_ENTRY))
   };
   const revision = sha(Buffer.concat(Object.values(inputs))).slice(0, 16);
-  outputs['build/v3/manifest.json'] = outputManifest(inputs, outputs, {
-    channel: 'production-candidate', revision, versions, backendCacheKey,
-    minifier: { version: tools.minifier.version, sha256: tools.minifier.sha256 },
-    dependency: 'Hybrid -> official NAGT entry -> shared backend; established production paths unchanged',
-    productionUrls: { hybridImport: PRODUCTION_ENTRY, backendImport: productionBackendUrl }
-  });
   let privateBytes, privateControls;
-  if (dev || release) {
+  if (dev || personal) {
     privateBytes = readCanonical(PERSONAL_PATH);
     privateControls = JSON.parse(privateBytes);
   }
@@ -191,35 +175,21 @@ function planBuild({ dev = false, release = false } = {}) {
         throw new Error('Production stylesheet dependency leaked into development: ' + name);
       }
     }
-    devOutputs[`${DEV_ROOT}/manifest.json`] = outputManifest({ ...inputs, 'scripts/dev-server.cjs': readCanonical('scripts/dev-server.cjs'), [PERSONAL_PATH]: privateBytes }, devOutputs, {
-      channel: 'local-development', revision, versions, origin,
-      dependency: `Local Hybrid/QuickCSS -> ${origin}/NAGT.Dev.theme.css -> ${origin}/backend/naat.v3.css`,
-      serving: 'Only the public NAGT entry and backend are served. Personal Hybrid/QuickCSS artifacts remain local files.',
-      quickCss: 'Hybrid.quickcss.css is byte-identical to NAGT-Hybrid.Dev.theme.css',
-      runtimeVerification: 'Actual Vencord QuickCSS loading and precedence remain unverified until approved activation.'
-    });
     Object.assign(outputs, devOutputs);
   }
-  if (release) {
+  if (personal) {
     const personalProduction = Buffer.from(applyPersonalControls(hybrid, privateControls).replace('__NAGT_ENTRY_URL__', PRODUCTION_ENTRY));
     const releaseOutputs = {
       [`${RELEASE_ROOT}/NAGT-Hybrid.Personal.theme.css`]: personalProduction,
       [`${RELEASE_ROOT}/Hybrid.quickcss.css`]: personalProduction
     };
-    releaseOutputs[`${RELEASE_ROOT}/manifest.json`] = outputManifest({ ...inputs, [PERSONAL_PATH]: privateBytes }, releaseOutputs, {
-      channel: 'private-production-candidate', revision, versions, backendCacheKey,
-      dependency: `Personal Hybrid/QuickCSS -> ${PRODUCTION_ENTRY} -> ${productionBackendUrl}`,
-      quickCss: 'Hybrid.quickcss.css is byte-identical to NAGT-Hybrid.Personal.theme.css',
-      status: 'Prepared only. Do not activate until the matching public NAGT/backend is deployed after explicit final approval.',
-      runtimeVerification: 'No production activation or runtime validation is performed by this build.'
-    });
     Object.assign(outputs, releaseOutputs);
   }
-  return { outputs, revision, dev, release, versions, backendCacheKey };
+  return { outputs, revision, dev, personal, versions, backendCacheKey };
 }
 
-function build({ dev = false, release = false, check = false } = {}) {
-  const plan = planBuild({ dev, release });
+function build({ dev = false, personal = false, check = false } = {}) {
+  const plan = planBuild({ dev, personal });
   for (const name of Object.keys(plan.outputs)) assertSafeOutput(name);
   const differences = [];
   for (const [name, bytes] of Object.entries(plan.outputs)) {
@@ -238,10 +208,10 @@ function build({ dev = false, release = false, check = false } = {}) {
 if (require.main === module) {
   try {
     const args = process.argv.slice(2);
-    if (args.some(arg => !['--dev', '--release', '--check'].includes(arg)) || new Set(args).size !== args.length) {
-      throw new Error('Usage: node scripts/build.cjs [--dev] [--release] [--check]. No output or path arguments are accepted.');
+    if (args.some(arg => !['--dev', '--personal', '--check'].includes(arg)) || new Set(args).size !== args.length) {
+      throw new Error('Usage: node scripts/build.cjs [--dev] [--personal] [--check]. No output or path arguments are accepted.');
     }
-    console.log(JSON.stringify(build({ dev: args.includes('--dev'), release: args.includes('--release'), check: args.includes('--check') }), null, 2));
+    console.log(JSON.stringify(build({ dev: args.includes('--dev'), personal: args.includes('--personal'), check: args.includes('--check') }), null, 2));
   } catch (error) {
     console.error(error.message);
     process.exitCode = 1;

@@ -6,8 +6,8 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const cp = require('node:child_process');
 const vm = require('node:vm');
-const root = fs.realpathSync(path.resolve(__dirname, '../..'));
-const base = path.join(root, '.local/integration-input-tests');
+const root = fs.realpathSync(path.resolve(__dirname, '..'));
+const base = path.join(root, '.local/test-output');
 const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const sourceScript = fs.readFileSync(path.join(root, 'scripts/capture-personal-controls.cjs'));
 const actualQuickCss = path.join(process.env.APPDATA || '', 'Vencord/settings/quickCss.css');
@@ -215,6 +215,11 @@ try {
   const receiptFile = path.join(runtime, 'results.json');
   fs.writeFileSync(receiptFile, JSON.stringify(receipt, null, 2) + '\n');
   console.log(JSON.stringify({ pass: receipt.pass, checks: checks.length,
-    failed: checks.filter(item => !item.pass).map(item => item.name), limitations, results: path.relative(root, receiptFile).replace(/\\/g, '/') }, null, 2));
+    failed: checks.filter(item => !item.pass).map(item => item.name), limitations, ...(!receipt.pass?{results:receiptFile}:{}) }, null, 2));
+  if(receipt.pass) {
+    if(!runtime.startsWith(base+path.sep)) throw Error('Invalid test cleanup path');
+    fs.rmSync(runtime,{recursive:true,force:true});
+    if(fs.readdirSync(base).length===0) fs.rmdirSync(base);
+  }
   if (!receipt.pass) process.exitCode = 1;
 }
