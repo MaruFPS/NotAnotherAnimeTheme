@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "channel": "production-candidate",
+  "revision": "afd1b7660694ba72",
+  "versions": {
+    "NAGT": "3.3.0",
+    "legacy": "3.3.0",
+    "Hybrid": "9.1.0"
+  },
+  "backendCacheKey": "8fa30e563f21",
+  "minifier": {
+    "version": "minify v2.24.17",
+    "sha256": "0d113e0fe535606cef46e9f007cbb6a237293e9d3133491d0ccb4d71a86c0cc3"
+  },
+  "dependency": "Hybrid -> official NAGT entry -> shared backend; established production paths unchanged",
+  "productionUrls": {
+    "hybridImport": "https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NotAnotherGlassTheme.theme.css",
+    "backendImport": "https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/build/v3/naat.v3.css?v=8fa30e563f21"
+  },
+  "sources": {
+    "scripts/build-tools.json": "e7d20539d71a18b44e0c54b63481126c0694bbce97bb700aca586ed3d721905d",
+    "scripts/build.cjs": "1ff48ca93a7da805ae020dc92e579a7744340a514e2af62d7bf6f245c8cd262d",
+    "build.ps1": "809a9661264fc90822c26898f1fedef1b2cacc8d4ba30aa3d7b67f7c58793515",
+    "css/v3/naat.v3.css": "5526936174f1df67dbca47ac7e2912c3fb4eb8814abe2ea936685ab43ca901e9",
+    "css/v3/naat-min.v3.css": "5683c392ae0460f3a8f56d168c530b4b344bea6b5608a490163df138f6a371c9",
+    "source/hybrid.css": "6d0a10518bc4550d58296390f3748b62a27502bef1a71b507ba521ff05af025b",
+    "NotAnotherGlassTheme.theme.css": "63dfa2dffb98a19339032449f38e904fae40c2e49fa549d47c1e40b03fb1c76a",
+    "NotAnotherAnimeTheme.theme.css": "75f7289faf8f36205f9d0d828d587b4b4f7e05f5aa922d9cfd9a67166c01d49e"
+  },
+  "outputs": {
+    "build/v3/naat.v3.css": {
+      "bytes": 30016,
+      "sha256": "8fa30e563f2106a0c0e7aa0a50a31f36b6b7e4a8b7d1748ee9d5b437299dd8ee"
+    },
+    "build/v3/naat-min.v3.css": {
+      "bytes": 3521,
+      "sha256": "4fbba27a34080e885d1b25eac510d7bacf10cc1434c48af8ec6f00cdb83eb4b0"
+    },
+    "NotAnotherGlassTheme.theme.css": {
+      "bytes": 8553,
+      "sha256": "63dfa2dffb98a19339032449f38e904fae40c2e49fa549d47c1e40b03fb1c76a"
+    },
+    "NotAnotherAnimeTheme.theme.css": {
+      "bytes": 8784,
+      "sha256": "75f7289faf8f36205f9d0d828d587b4b4f7e05f5aa922d9cfd9a67166c01d49e"
+    },
+    "NAGT-Compact.css": {
+      "bytes": 12161,
+      "sha256": "1d7f5152ba7fe175dc8f9cf49dbd4c9972d0d9260fad8fffe81a4a779950b403"
+    }
+  }
+}

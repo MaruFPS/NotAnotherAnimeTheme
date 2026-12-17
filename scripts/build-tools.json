@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "minifier": {
+    "file": "minify.exe",
+    "version": "minify v2.24.17",
+    "sha256": "0d113e0fe535606cef46e9f007cbb6a237293e9d3133491d0ccb4d71a86c0cc3",
+    "release": "https://github.com/tdewolff/minify/releases/tag/v2.24.17",
+    "platform": "windows-amd64"
+  },
+  "development": {
+    "host": "127.0.0.1",
+    "port": 8765
+  }
+}

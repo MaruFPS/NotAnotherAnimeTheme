@@ -2,3 +2,6 @@ NotAnotherTestTheme.theme.css
 .vs/slnx.sqlite
 minify
 minify.exe
+
+# Private development configurations, generated loopback builds and test profiles.
+/.local/
