@@ -1,96 +1,45 @@
-<p align="center">
-<img src = "https://raw.githubusercontent.com/puckzxz/NotAnotherAnimeTheme/master/image/header.jpg">
-</p>
+# NotAnotherGlassTheme and NAGT Hybrid
 
-<p align="center">
-    <a href="https://discord.gg/FdZhbjY" alt="Get Support">
-        <img src="https://img.shields.io/discord/412794678791110664.svg?label=Support&logo=discord&style=flat-square&logoColor=%23ffffff&colorB=%237289DA" /></a>
-    <a href="https://github.com/puckzxz/NotAnotherAnimeTheme/commits/master" alt="Latest Commit">
-        <img src="https://img.shields.io/github/last-commit/puckzxz/NotAnotherAnimeTheme.svg?logo=GitHub&style=flat-square" /></a>
-</p>
+NAGT is the shared glass theme built on NotAnotherAnimeTheme. NAGT Hybrid imports NAGT and adds a compact floating shell. Both use the same maintained backend; Hybrid does not contain a second copy of it.
 
-NotAnotherAnimeTheme is a highly customizable theme for Discord (with [BetterDiscord](https://betterdiscord.app) or [Powercord](https://powercord.dev/)) allowing for a revitalized and fresh take on the Discord UI. Every part of the theme is customizable, from the background image to the scroll bar colors. The user has full control over the default configuration. Preview pictures can be found [here.](https://github.com/puckzxz/NotAnotherAnimeTheme#images-of-variations)
+This branch contains the permanent November frontend migration, shared Shop/call/voice/DevTools coverage, and the preserved media glow controls. Release versions and changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
-## Installation
-### For BetterDiscord
+## Install or use QuickCSS
 
-1. Ensure [Bandaged BetterDiscord](https://betterdiscord.app) is installed.
-2. Download the theme here:
-      * [NotAnotherAnimeTheme](https://betterdiscord.app/theme/NotAnotherAnimeTheme)
-3. Place the theme file inside of the BetterDiscord `themes` folder.
-4. Restart the Discord client either by right clicking the tray icon and clicking "Quit Discord" or by pressing Ctrl+R inside the client.
-5. Go to User Settings in Discord > Themes > Select `NotAnotherAnimeTheme v3.2 by puckzxz#2080`
+- **NAGT:** download [NotAnotherGlassTheme.theme.css](https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NotAnotherGlassTheme.theme.css) into your theme loader's theme folder and enable it.
+- **Hybrid:** use [NAGT-Compact.css](https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NAGT-Compact.css). It can be used as a theme file or pasted in full into Vencord's QuickCSS editor. If your loader requires a `.theme.css` suffix, give the downloaded file that suffix.
+- The legacy [NotAnotherAnimeTheme.theme.css](https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NotAnotherAnimeTheme.theme.css) filename remains supported as an entry to full NAGT.
 
-### For Powercord
-1. Ensure Powercord is installed on your computer. If not, install it [here](https://powercord.dev/installation).
-2. Navigate to where the Powercord source files are on your computer
-3. From the Powercord source folder, (Most likely named "powercord") navigate to the themes folder: powercord -> src -> Powercord -> themes.
-4. Within this folder, create a new folder called "NotAnotherAnimeTheme". Download the repository into the folder.
-5. Great! NotAnotherAnimeTheme is now installed on your Discord client! If it's running, restart it for the changes to take place.
+Use one injector for the chosen variant. Hybrid loads NAGT itself, so a separate enabled NAGT theme is unnecessary. Replace an older complete QuickCSS theme rather than appending another one beneath it.
 
-## FAQ
+The dependency chain is:
 
-### Q: *Where is the BetterDiscord Theme folder located?*
+```text
+Hybrid customization panel + shell
+  -> official NotAnotherGlassTheme.theme.css
+    -> build/v3/naat.v3.css
+```
 
-* Usually it is installed in ` %AppData%\BetterDiscord\themes`, however for a custom installation, the location can be found by going to User Settings in Discord > Themes > Open Theme Folder.
+Hybrid keeps all 122 public controls in one readable panel. Edit its values directly in QuickCSS to keep your personal configuration while inheriting shared NAGT updates on stylesheet/client reload. Remote updates remain subject to normal caching; CSS imports are not live file watchers. Shell changes in the pasted Hybrid itself require a deliberate update that preserves your values.
 
-### Q: *I'm still not sure on how to install this*
+## Design and coverage
 
-* Here is a video that goes through the steps for [downloading](https://www.youtube.com/watch?v=1ML5_F-n5iw) and [installing](https://www.youtube.com/watch?v=R-aZTjHWRZc) on BetterDiscord.
+NAGT exposes the existing wallpaper/glass by removing opaque structural paint. Shop artwork, cosmetic previews, camera/screen-share content and interaction states retain their component styling. The theme uses shared Game Shop structure rather than per-game rules.
 
-### Q: *How would I go about customizing the theme?*
+The shared implementation owns glass, Discord backgrounds, media styling, Shop, calls, voice states and internal DevTools appearance. Hybrid owns shell geometry and suppresses its duplicate viewport outline while a native docked right panel is present. Discord remains responsible for the panel's available-width layout.
 
-* The details on how to customize the theme are [here.](https://www.youtube.com/watch?v=YYsdNkLOQjU)
-* Feeling lazy? You can check out these theme generators that do all the hard work for you. [Wubzy's Site](https://wubzy.xyz/util/theme) and [LimeShark](https://limeshark.dev/editor/NotAnotherAnimeTheme)
+The customization audit distinguishes working, legacy and unverified controls. A retained definition does not guarantee an effect in every current Discord component. See the release audit reports under `migration/` before changing or removing legacy controls. Deprecated video-background behavior is not restored.
 
-### Q: *Where did the different theme files go for the amount of server columns?*
-* Since V3 you now change the amount of columns from inside the theme file, `--server-listing-width`
+## Develop and build
 
-## Contributing
+Editable shared sources are under `css/v3/`; `source/hybrid.css` is the authoritative Hybrid source. `NAGT-Compact.css` and `build/v3/` are generated artifacts. The minimal stylesheet is independently authored, not the compressed version of full NAGT.
 
-Have you made something cool with NotAnotherAnimeTheme and feel like sharing it? Fork me and add it to the community folder! If you're not git savvy you can either open an issue or just PM it to me on discord and I'll add your theme!
+See [build and verification instructions](docs/BUILD.md) for the pinned minifier, deterministic builds, isolated development imports, optional local tests and private personal exports.
 
-## Support
+Private configurations, browser profiles and diagnostics stay in ignored `.local/` paths. Do not commit personal QuickCSS or copy the historical compatibility workspace into a release. A personal production export is generated locally from the same Hybrid source; it is not a public default.
 
-A Discord server was made for issues, support, comments, recommendations, etc.
+## Foundation and credits
 
-[<img src="https://canary.discordapp.com/api/guilds/412794678791110664/widget.png?style=banner3">](https://discord.gg/FdZhbjY)
+Thanks to puckzxz for [NotAnotherAnimeTheme](https://github.com/puckzxz/NotAnotherAnimeTheme), capnkitten for the Hybrid foundation, and maru for the glass implementation and customization work. The original foundation remains on `master`; existing community themes and assets are preserved in this repository.
 
-Any issues can be expressed by:
-
-* [Joining the Discord server](https://discord.gg/FdZhbjY)
-* [Opening an issue on GitHub](https://github.com/puckzxz/NotAnotherAnimeTheme/issues)
-
-## Notes
-
-While the theme is Free and Open Source, it takes time to keep the theme up to date. If you enjoy the theme please consider supporting the Author to continue maintenance and development of it.
-
-* [Donate with PayPal](https://www.paypal.me/ChrisBock)
-
-In the appearance settings make sure **Dark** is selected.
-
-This theme is **NOT** minimal mode compatible.
-
-## Acknowledgements
-
-* Thanks to [V-X](https://github.com/ImVexed) for creating and hosting the CDN that NotAnotherAnimeTheme uses
-
-* Thanks to [Qu4k3](https://github.com/Qu4k3) for helping with countless issues
-
-## Images of variations
-
-### Single Column Server List
-
-![NotAnotherAnimeThemeSCSL](https://i.imgur.com/UxFoW03.jpg)
-
-### Double Column Server List
-
-![NotAnotherAnimeTheme](https://i.imgur.com/mw6SCPt.jpg)
-
-### Triple Column Server List
-
-![NotAnotherAnimeThemeTCSL](https://i.imgur.com/a5sdC2C.jpg)
-
-### Quadruple Column Server List
-
-![NotAnotherAnimeThemeQCSL](https://i.imgur.com/EwgpmhY.jpg)
+See [LICENSE](LICENSE).
