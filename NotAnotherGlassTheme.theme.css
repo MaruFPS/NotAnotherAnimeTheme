@@ -1,14 +1,14 @@
 /**
 * @name NotAnotherGlassTheme
 * @author puckzxz x maru
-* @version 3.2
+* @version 3.3.0
 * @description Performance-focused glass fork of NotAnotherAnimeTheme with Maru controls
 * @invite FdZhbjY
 * @source https://github.com/MaruFPS/NotAnotherAnimeTheme/tree/maru-glass
 * @updateUrl https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NotAnotherGlassTheme.theme.css
 */
 
-@import url(https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/build/v3/naat.v3.css?v=1a9593d68a7a);
+@import url("https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/build/v3/naat.v3.css?v=8fa30e563f21");
 
 /*
   To make editing this theme easier I recommend using Notepad++
@@ -242,6 +242,19 @@
   --maru-media-knob-color: #ffffff;
   --maru-media-knob-glow: 0 0 5px rgb(255, 255, 255);
 
+  /* Animated media glow: independent duration, spread, opacity and palette.
+     Palette defaults follow the existing public accent, not private values. */
+  --maru-media-bar-glow-duration: 5s;
+  --maru-media-bar-glow-spread: 5px;
+  --maru-media-knob-glow-duration: 5s;
+  --maru-media-knob-glow-spread: 5px;
+  --maru-media-glow-opacity: 100%;
+  --maru-media-glow-color-1: var(--maru-accent);
+  --maru-media-glow-color-2: color-mix(in srgb, var(--maru-accent) 45%, black);
+  --maru-media-glow-color-3: color-mix(in srgb, var(--maru-accent) 60%, white);
+  --maru-media-glow-color-4: color-mix(in srgb, var(--maru-accent) 25%, black);
+  --maru-media-glow-color-5: color-mix(in srgb, var(--maru-accent) 30%, white);
+
   /*
     Favorites Icon
     Position examples:
@@ -268,25 +281,4 @@
   /* UI text readability */
 --maru-ui-text-color: #e2e2e2;
 --maru-ui-muted-text-color: #e2e2e2;
-}
-
-/* Hide Discord quest / promotional bar */
-#app-mount [data-testid="quest-bar-container"] {
-    display: none !important;
-}
-
-/* stop chat content from rendering underneath the composer */
-#app-mount .messagesWrapper__36d07 {
-    clip-path: inset(0 0 16px 0);
-}
-
-/* DM list — Discord dynamically resizes the viewport;
-   this only removes the remaining overlap. */
-#app-mount [data-list-id^="private-channels-"] {
-    clip-path: inset(0 0 16px 0);
-}
-
-/* Server channel list — same dynamic behavior, different seam correction. */
-#app-mount #channels {
-    clip-path: inset(0 0 12px 0);
 }

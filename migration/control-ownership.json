@@ -1,0 +1,1274 @@
+{
+  "format": 1,
+  "phase": 1,
+  "scope": "Definition ownership and static references; no runtime or external-plugin functionality pass is claimed.",
+  "counts": {
+    "total": 122,
+    "NAGT": 115,
+    "Hybrid": 7,
+    "withInternalReference": 72,
+    "withoutInternalReference": 50
+  },
+  "sharedMedia": {
+    "implementation": "css/v3/naat.v3.css",
+    "controlsAdded": 10,
+    "privatePalettePublished": false,
+    "publicPalette": "derived from existing public maru-accent",
+    "animation": "clockwise typed-angle knob; passed-track-only fill; reduced-motion static fallback",
+    "priorityRemovals": [
+      "box-shadow: var(--maru-media-knob-glow) (two declarations)",
+      "background-color: var(--maru-media-progress-color)",
+      "box-shadow: var(--maru-media-progress-glow)",
+      "background-color: var(--maru-media-knob-color)"
+    ],
+    "animationTailSha256": "21bce71253967b74ae6dc6de98d581d8e52d45ede752e382912cfa3a753f4dac",
+    "provenance": "Latest preserved Hybrid media tail, newline-normalized; integrated unchanged into the authoritative shared backend. Transient extraction removed."
+  },
+  "controls": [
+    {
+      "name": "--maru-accent",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-accent-soft",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-accent-hover",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--main-theme-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-ui-text-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-ui-muted-text-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--theme-background-image",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--theme-background-position",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--theme-background-size",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--theme-background-repeat",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--theme-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-settings",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-page",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-modal",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-card",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-activity",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-quest",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-shop",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-player",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-composer",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-account",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-blur",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-popout-blur",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--naat-glass-activity-blur",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--home-icon-image",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--home-icon-image-position",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--home-icon-image-zoom",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--home-icon-image-repeat",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-favorites-icon-image",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-favorites-icon-position",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-favorites-icon-size",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-favorites-icon-repeat",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-app-margin",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-app-radius",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-titlebar-height",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-shell-tint",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-shell-sidebar-tint",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-shell-edge",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-shell-edge-dark",
+      "owner": "Hybrid",
+      "mirroredInHybrid": false,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--server-listing-width",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-guild-list-offset",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-home-favorites-width",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-home-favorites-offset",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--maru-home-favorites-bottom-margin",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--font-size",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--maru-message-background",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-background-hover",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-radius",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-padding-block",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-padding-inline",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-margin-left",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-margin-right",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-message-row-gap",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--mention-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--mention-sider",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--mention-hover-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--maru-reply-glow-opacity",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-reply-glow-border-opacity",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-reply-glow-blur",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-reply-glow-spread",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--category-hover-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--member-listing-role-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--text-voice-channel-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--text-voice-channel-hover-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--text-voice-channel-selected-text-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--unread-text-channel-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--unread-text-channel-bubble-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--channel-limit-count-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--channel-limit-background-left",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--channel-limit-background-right",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--small-user-popout-background-image",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--small-user-popout-background-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--small-user-popout-background-image-position",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--big-user-popout-background-image",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--big-user-popout-background-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--big-user-popout-background-image-position",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--code-markup-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--code-markup-border",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--message-box-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [
+        "css/v3/naat-min.v3.css"
+      ],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--embed-background-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--message-hover-buttons-background",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--context-menu-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--maru-select-background",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--emoji-menu-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--emoji-menu-sider-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--emoji-menu-server-header-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--emoji-menu-bottom-bar-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--emoji-menu-search-bar-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--message-search-menu-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--message-search-container-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--message-search-result-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--add-discover-icon-transparency",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--add-discover-icon-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--folder-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--expanded-folder-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--reaction-emoji-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--reaction-emoji-border-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--reaction-emoji-hover-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--reaction-emoji-hover-border-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--unread-message-divider-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--unread-message-divider-font-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--new-messages-bar-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--new-messages-bar-font-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--scrollbar-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--video-screen-button-background-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--video-screen-button-foreground-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--video-screen-button-background-hovor-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--video-screen-button-foreground-hovor-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "no-reference-in-latest-full-implementation",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "retain-for-legacy-compatibility; do-not-reconnect-or-remove-in-phase1"
+    },
+    {
+      "name": "--maru-media-knob-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-progress-color",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-knob-glow",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-progress-glow",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-bar-glow-duration",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-bar-glow-spread",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-knob-glow-duration",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-knob-glow-spread",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-opacity",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-color-1",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-color-2",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-color-3",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-color-4",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    },
+    {
+      "name": "--maru-media-glow-color-5",
+      "owner": "NAGT",
+      "mirroredInHybrid": true,
+      "internalConsumption": "static-reference-evidenced",
+      "runtimeFunctionality": "pending-current-runtime-verification",
+      "externalPluginConsumption": "unverified; final-functionality-audit-required",
+      "alternateThemeReferences": [],
+      "policy": "preserve-existing-definition-and-consumption"
+    }
+  ],
+  "finalAudit": {
+    "required": true,
+    "investigate": [
+      "internal scoped consumption and effective cascade",
+      "actual external plugin consumers",
+      "legacy-only consumers and unsupported controls",
+      "actual runtime functionality of each public control"
+    ],
+    "constraints": [
+      "no removal, repurposing or arbitrary reconnection in Phase1",
+      "do not restore deprecated video-background functionality"
+    ]
+  }
+}

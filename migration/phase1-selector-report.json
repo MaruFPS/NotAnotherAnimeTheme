@@ -1,0 +1,588 @@
+{
+  "format": 1,
+  "phase": 1,
+  "frontendEvidence": {
+    "build": 667580,
+    "hash": "7f6f109b760a6a8abddc126518351081780500c5",
+    "runtimeBuildVerified": false
+  },
+  "method": "Promote verified November shared source; exact complete identifier mappings only for independent minimal theme; preserve documented semantic repairs separately. No blind suffix replacement, new Shop/voice/DevTools coverage, or unresolved-identifier deletion.",
+  "full": {
+    "productionSourceBeforeSha256": "89cb916580763eaf8c7026e66f11ef6117f7a5f3b05e49e43e26703da7194766",
+    "frozenSourceBeforeSha256": "89cb916580763eaf8c7026e66f11ef6117f7a5f3b05e49e43e26703da7194766",
+    "novemberReferenceSha256": "ba4895b95d24fd8cd7ebefbc637a322fe08bf59b0dcdcc7ba8c6c3cdbe94724b",
+    "originalRulesPreserved": 205,
+    "usedIdentifiers": 297,
+    "exactMappedIdentifiers": 249,
+    "semanticRepairs": [
+      {
+        "from": "sidebar_c48ade",
+        "to": "sidebar_pog62O",
+        "reason": "The original rule makes only the main sidebar bottom pseudo-element seam transparent. The current main sidebar module explicitly exports sidebar_pog62O; its :after rule creates an opaque 8px bottom seam. Targeting that exact current pseudo-element restores the intended feature. This is a documented semantic repair of an inherited stale selector, not proof that sidebar_c48ade directly migrated to this class."
+      },
+      {
+        "from": "privateChannels__35e86",
+        "to": "privateChannels_u88IQl",
+        "reason": "The original rule removes the private-channel root background. The current private-channel module explicitly exports privateChannels_u88IQl; its CSS defines an opaque flex-column private-channel root background. This exact current root restores intended DM-list transparency without a broad class-prefix selector. This is a documented semantic repair, not a verified direct old-to-new identifier migration."
+      }
+    ],
+    "retainedUnresolvedCount": 46,
+    "retainedUnresolved": [
+      {
+        "from": "itemsContainer_ef3116",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "wrapper__48112",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "listItem-GuPuDH",
+        "reason": "No verifiable mapping in current/historical cache; retained unchanged."
+      },
+      {
+        "from": "wrapper-21YSNc",
+        "reason": "No verifiable mapping in current/historical cache; retained unchanged."
+      },
+      {
+        "from": "wrapper__67dba",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pill__5bc7e",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pill_ed9a5f",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "expandedFolderBackground__48112",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pill__1f388",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "modalContent__8fb25",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container_a823cd",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "activity__5be3e",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "overlay_0bea0",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container_a56260",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "contentContainer_a56260",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "shelfCard_c676ef",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "content__08415",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "shopFullscreen__08415",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pageWrapper__6db1d",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "shopScrollBackgroundPrimary__28f1d",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pageWrapperBackgroundPrimary__36469",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "darkCardBackground_c3d04b",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "lightCardBackground_c3d04b",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "cardBackground_c23530",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "scroller__244e5",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container__23ba6",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "optionsList__78f69",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container__710ee",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "card__88264",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "previewCard_f70348",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "card__73069",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "cardPrimary__73069",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container_eb2cd2",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "subscription_d970da",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "popout__3f413",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "container__9497c",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "modalFooter_ababa2",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "modalFooter__2bb83",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "contentFooterPortrait_e40371",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "scroller__28a87",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "bar_a562c8",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "barFill_a562c8",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "eventStatusBrand__08773",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "wrapper_f528aa",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "scroller__376cb",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "active_aa8da2",
+        "reason": "no cached JS export for legacy class"
+      }
+    ],
+    "stableActivitySelectorChanges": 4,
+    "sharedAdditions": [
+      "Four functional wrapper tail rules relocated once into backend",
+      "Two existing November Nitro paint fixes moved from standalone Hybrid into shared backend",
+      "Latest shared media animation tail recovered unchanged except placement, with five documented historical priority removals"
+    ],
+    "sourceSha256": "cfad58e58788d5733d4146e8873205cc3026a867badb706d970382ce10112b1b"
+  },
+  "minimal": {
+    "sourceBeforeSha256": "e184252986b4afad4d6884ad4b6cd47eab1417e56cf9e578e460663185ec078a",
+    "generatedIdentifiers": 70,
+    "exactMapped": [
+      {
+        "from": "appMount__51fd7",
+        "to": "appMount_gEkNtR"
+      },
+      {
+        "from": "app__160d8",
+        "to": "app_QbT-Jy"
+      },
+      {
+        "from": "bg__960e4",
+        "to": "bg_Fd0FEH"
+      },
+      {
+        "from": "wrapper_ef3116",
+        "to": "wrapper_5dqHTG"
+      },
+      {
+        "from": "panels__5e434",
+        "to": "panels_pog62O"
+      },
+      {
+        "from": "container__2637a",
+        "to": "container_H5ozaj"
+      },
+      {
+        "from": "chat_f75fb0",
+        "to": "chat_z_gUBg"
+      },
+      {
+        "from": "chatContent_f75fb0",
+        "to": "chatContent_z_gUBg"
+      },
+      {
+        "from": "themed__9293f",
+        "to": "themed_ybUK7Z"
+      },
+      {
+        "from": "container_c8ffbb",
+        "to": "container_86es0b"
+      },
+      {
+        "from": "members_c8ffbb",
+        "to": "members_86es0b"
+      },
+      {
+        "from": "channelTextArea_f75fb0",
+        "to": "channelTextArea_z_gUBg"
+      },
+      {
+        "from": "themedBackground__74017",
+        "to": "themedBackground_2x8-Qn"
+      },
+      {
+        "from": "scroller__99e7c",
+        "to": "scroller_Bce46W"
+      },
+      {
+        "from": "children__9293f",
+        "to": "children_ybUK7Z"
+      },
+      {
+        "from": "wrapper__6e9f8",
+        "to": "wrapper_JJ-hgR"
+      },
+      {
+        "from": "childWrapper__6e9f8",
+        "to": "childWrapper_JJ-hgR"
+      },
+      {
+        "from": "childWrapperNoHoverBg__6e9f8",
+        "to": "childWrapperNoHoverBg_JJ-hgR"
+      },
+      {
+        "from": "listItemWrapper__91816",
+        "to": "listItemWrapper_tQErD4"
+      },
+      {
+        "from": "wrapper_cc5dd2",
+        "to": "wrapper_hqZPsU"
+      },
+      {
+        "from": "tutorialContainer__1f388",
+        "to": "tutorialContainer_1IyMuq"
+      },
+      {
+        "from": "tabBody__133bf",
+        "to": "tabBody_zrUwGA"
+      },
+      {
+        "from": "container__133bf",
+        "to": "container_zrUwGA"
+      },
+      {
+        "from": "member_c8ffbb",
+        "to": "member_86es0b"
+      },
+      {
+        "from": "nowPlayingColumn__133bf",
+        "to": "nowPlayingColumn_zrUwGA"
+      },
+      {
+        "from": "container__7d20c",
+        "to": "container_GNEh_C"
+      },
+      {
+        "from": "wrapper_d852db",
+        "to": "wrapper_gFyPwI"
+      },
+      {
+        "from": "wrapper_fc8177",
+        "to": "wrapper_oITdBA"
+      },
+      {
+        "from": "standardSidebarView__23e6b",
+        "to": "standardSidebarView_jnk11m"
+      },
+      {
+        "from": "sidebarRegionScroller__23e6b",
+        "to": "sidebarRegionScroller_jnk11m"
+      },
+      {
+        "from": "layer__960e4",
+        "to": "layer_Fd0FEH"
+      },
+      {
+        "from": "contentRegion__23e6b",
+        "to": "contentRegion_jnk11m"
+      },
+      {
+        "from": "contentRegionScroller__23e6b",
+        "to": "contentRegionScroller_jnk11m"
+      },
+      {
+        "from": "channelAttachmentArea_b77158",
+        "to": "channelAttachmentArea_iH8bsl"
+      },
+      {
+        "from": "upload_aa605f",
+        "to": "upload_JyxBSo"
+      },
+      {
+        "from": "searchBar__5ec2f",
+        "to": "searchBar_wVFOQW"
+      },
+      {
+        "from": "interactive_bf1984",
+        "to": "interactive_ERB-Vv"
+      },
+      {
+        "from": "embedFull__623de",
+        "to": "embedFull_XyW1ZT"
+      },
+      {
+        "from": "footer__4d95d",
+        "to": "footer_BOOBu-"
+      },
+      {
+        "from": "textContainer__4d95d",
+        "to": "textContainer_BOOBu-"
+      },
+      {
+        "from": "codeView__4d95d",
+        "to": "codeView_BOOBu-"
+      },
+      {
+        "from": "container__0f2e8",
+        "to": "container_g7esM5"
+      },
+      {
+        "from": "panel__5dec7",
+        "to": "panel_8eCwJY"
+      },
+      {
+        "from": "root_bfe55a",
+        "to": "root_rTsZa_"
+      },
+      {
+        "from": "wrapper_cb9592",
+        "to": "wrapper_hbKzX7"
+      },
+      {
+        "from": "callContainer_cb9592",
+        "to": "callContainer_hbKzX7"
+      },
+      {
+        "from": "resizeHandle__01ae2",
+        "to": "resizeHandle_FrbQJp"
+      },
+      {
+        "from": "container__01ae2",
+        "to": "container_FrbQJp"
+      },
+      {
+        "from": "chatLayerWrapper__01ae2",
+        "to": "chatLayerWrapper_FrbQJp"
+      },
+      {
+        "from": "channelChatWrapper_cb9592",
+        "to": "channelChatWrapper_hbKzX7"
+      },
+      {
+        "from": "container_f369db",
+        "to": "container_BkGrJJ"
+      },
+      {
+        "from": "mainCard_f369db",
+        "to": "mainCard_BkGrJJ"
+      },
+      {
+        "from": "container_faa96b",
+        "to": "container_SOY5H6"
+      },
+      {
+        "from": "membersWrap_c8ffbb",
+        "to": "membersWrap_86es0b"
+      },
+      {
+        "from": "privateChannels_e6b769",
+        "to": "privateChannels_u88IQl"
+      },
+      {
+        "from": "chatGradient__36d07",
+        "to": "chatGradient_8AE1Qq"
+      },
+      {
+        "from": "chatTypingGradientAtBottom__36d07",
+        "to": "chatTypingGradientAtBottom_8AE1Qq"
+      },
+      {
+        "from": "chatTypingGradientNotAtBottom__36d07",
+        "to": "chatTypingGradientNotAtBottom_8AE1Qq"
+      },
+      {
+        "from": "sidebar__5e434",
+        "to": "sidebar_pog62O"
+      },
+      {
+        "from": "titleContainer_e29cd7",
+        "to": "titleContainer_7NrAL2"
+      },
+      {
+        "from": "header_c6bf1b",
+        "to": "header_tLZg6c"
+      },
+      {
+        "from": "scroller__53543",
+        "to": "scroller_EDKX0U"
+      }
+    ],
+    "semanticRepairs": [
+      {
+        "from": "sidebar_c48ade",
+        "to": "sidebar_pog62O"
+      },
+      {
+        "from": "privateChannels__35e86",
+        "to": "privateChannels_u88IQl"
+      }
+    ],
+    "retainedUnresolved": [
+      {
+        "from": "itemCard__7e549",
+        "reason": "No retained verifiable mapping; preserved unchanged in independent minimal theme."
+      },
+      {
+        "from": "wrapper__00943",
+        "reason": "No retained verifiable mapping; preserved unchanged in independent minimal theme."
+      },
+      {
+        "from": "outer_bf1984",
+        "reason": "No retained verifiable mapping; preserved unchanged in independent minimal theme."
+      },
+      {
+        "from": "padded_bf1984",
+        "reason": "No retained verifiable mapping; preserved unchanged in independent minimal theme."
+      },
+      {
+        "from": "scroller__28a87",
+        "reason": "no cached JS export for legacy class"
+      },
+      {
+        "from": "pill_ed9a5f",
+        "reason": "no cached JS export for legacy class"
+      }
+    ],
+    "sourceSha256": "66d5aba6d0065a4721a3c61da33668ea10fcb8e8198d697ada100fb4c5e83585",
+    "design": "Minimal theme remains independent; existing declarations, specificity and order unchanged."
+  },
+  "wrappers": {
+    "sharedTailRelocated": true,
+    "composerMapping": {
+      "from": "messagesWrapper__36d07",
+      "to": "messagesWrapper_8AE1Qq"
+    },
+    "productionImportUrlsUnchanged": true,
+    "officialExistingDefaultsPreserved": 105,
+    "legacyExistingDefaultsPreserved": 97,
+    "legacyMissingDefaultsAdded": [
+      "--theme-background-position",
+      "--theme-background-size",
+      "--theme-background-repeat",
+      "--naat-glass-account",
+      "--naat-glass-activity-blur",
+      "--maru-media-progress-glow",
+      "--maru-ui-text-color",
+      "--maru-ui-muted-text-color"
+    ],
+    "newSharedMediaDefaults": {
+      "--maru-media-bar-glow-duration": "5s",
+      "--maru-media-bar-glow-spread": "5px",
+      "--maru-media-knob-glow-duration": "5s",
+      "--maru-media-knob-glow-spread": "5px",
+      "--maru-media-glow-opacity": "100%",
+      "--maru-media-glow-color-1": "var(--maru-accent)",
+      "--maru-media-glow-color-2": "color-mix(in srgb, var(--maru-accent) 45%, black)",
+      "--maru-media-glow-color-3": "color-mix(in srgb, var(--maru-accent) 60%, white)",
+      "--maru-media-glow-color-4": "color-mix(in srgb, var(--maru-accent) 25%, black)",
+      "--maru-media-glow-color-5": "color-mix(in srgb, var(--maru-accent) 30%, white)"
+    },
+    "officialControlCount": 115,
+    "legacyControlCount": 115,
+    "personalDefaultsImported": false
+  },
+  "unresolvedPolicy": "Full source retains all46 November unresolved identifiers. Independent minimal theme retains six unresolved identifiers. Do not infer current functionality from preserved identifier presence.",
+  "media": {
+    "source": "Latest installed Hybrid animation tail captured at approved Phase1 baseline",
+    "animationTailSha256": "21bce71253967b74ae6dc6de98d581d8e52d45ede752e382912cfa3a753f4dac",
+    "sharedOwnership": true,
+    "prioritiesReconciled": [
+      {
+        "change": "Static media knob shadow priority",
+        "count": 2
+      },
+      {
+        "change": "YTMD static progress color priority",
+        "count": 1
+      },
+      {
+        "change": "YTMD static progress shadow priority",
+        "count": 1
+      },
+      {
+        "change": "YTMD static knob color priority",
+        "count": 1
+      }
+    ],
+    "addedBackdropFilters": 0,
+    "clockwiseAngle": "0deg to360deg",
+    "progressTarget": "Elapsed/barFill element only; contain:layout anchor",
+    "reducedMotion": "Animated rules gated by prefers-reduced-motion:no-preference; static shadows retained",
+    "runtimeVerified": false
+  },
+  "validation": {
+    "fullCoreMatchesNovemberExceptDocumentedFivePriorities": true,
+    "originalOfficialDefaultsUnchanged": 105,
+    "originalLegacyDefaultsUnchanged": 97,
+    "productionImportsUnchanged": true,
+    "minimalDeclarationBlocksUnchanged": true,
+    "syntax": "Fresh minify v2.24.17 parse to stdout passed for full/minimal sources and both entry wrappers; no artifacts written by these checks."
+  }
+}

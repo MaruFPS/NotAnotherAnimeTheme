@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "scope": "Combined Checkpoints 2/3 shared coverage integration; source only, not a new runtime verification result.",
+  "provenance": {
+    "input": "User-tested experimental QuickCSS coverage tail after the preserved standalone implementation",
+    "standalonePrefixMatchesPreservedOriginal": true,
+    "experimentalTailSha256": "290b424cd70c1fafa5a0bc35d785b071d452effa073eb0b7e32640bda50ab130",
+    "phase1SourceSha256": "cfad58e58788d5733d4146e8873205cc3026a867badb706d970382ce10112b1b",
+    "integratedSourceSha256": "c1e74421d4a392713642e8dcb5a5913d79a289d05add40419990f6e2370bc848",
+    "integratedCoverageCanonicalSha256": "2bf190d6c7af351c9cd220c1aac01e09e6c3aacb816836571c3557e2504310eb",
+    "sourcePath": "css/v3/naat.v3.css",
+    "privateConfigurationCopiedIntoPublicSource": false
+  },
+  "inventory": {
+    "experimentalRuleGroups": 19,
+    "experimentalDeclarations": 25,
+    "excludedHybridRuleGroups": 1,
+    "excludedHybridDeclarations": 1,
+    "selectedSharedRuleGroupsBeforeConsolidation": 18,
+    "selectedSharedDeclarationsBeforeConsolidation": 24,
+    "consolidatedSharedRuleGroups": 14,
+    "consolidatedSharedDeclarations": 20,
+    "removedSupersededRuleGroups": 4,
+    "exactClassNames": [
+      "callContainer_hbKzX7",
+      "children_ybUK7Z",
+      "container_6EXS-A",
+      "container_Og3lGk",
+      "container_mBjXoo",
+      "filterBar_sO1rm5",
+      "filterOverlayContent_4Qm5zV",
+      "filterOverlay_4Qm5zV",
+      "filterSection_sO1rm5",
+      "headerBar_Jtnpgj",
+      "menu_Jtnpgj",
+      "panel_Jtnpgj",
+      "pulseGradient_BUFBam",
+      "resizeHandle_6EXS-A",
+      "root_rTsZa_",
+      "shopContainer_XBXDcd",
+      "shopViewWrapper_Mqg79R",
+      "shop_XBXDcd",
+      "sidebarContent_6EXS-A",
+      "standalone_Og3lGk",
+      "tabBarContainer_Jtnpgj",
+      "tabBar_Jtnpgj",
+      "tableContainer_Jtnpgj",
+      "toolbar_6ew4r1",
+      "wrapper_hbKzX7"
+    ]
+  },
+  "decisions": [
+    {
+      "area": "Featured/Orbs Shop",
+      "result": "Retain tested exact Shop wrapper/container classes; change background-color only; preserve artwork descendants."
+    },
+    {
+      "area": "Browse filters",
+      "result": "V2 replaces both V1 filter groups: all four tested filter shells use transparent background/borders and no box shadow; no extra panel tint."
+    },
+    {
+      "area": "Game Shops",
+      "result": "One common standalone_Og3lGk scope; retain lowercase l in Og3lGk. Exact root/header structural backgrounds cleared; hero/background prefix families change background-color only. No per-game selectors or has() selectors."
+    },
+    {
+      "area": "Calls",
+      "result": "Retain tested private/server call wrapper/container/root background-color clears. Video/avatar/participant content is not targeted."
+    },
+    {
+      "area": "Empty voice",
+      "result": "Retain container fill clear and visibility:hidden only on the tested decorative pulse gradient; preserve its layout footprint and sibling controls."
+    },
+    {
+      "area": "DevTools tint",
+      "result": "V2 theme-transparency background replaces V1 naat-glass-settings tint; no new opacity variable or blur."
+    },
+    {
+      "area": "DevTools structure",
+      "result": "One V2 descendant group supersedes V1; exact container scope confines native tables/header prefixes and named structural surfaces."
+    },
+    {
+      "area": "DevTools borders/header",
+      "result": "Retain outer-border/shadow, resize-handle paint and DevTools-only children_ybUK7Z::after cleanup; no geometry/hit-target changes."
+    },
+    {
+      "area": "Divider ownership",
+      "from": "--maru-shell-edge",
+      "to": "--border-subtle",
+      "fallback": "rgba(255, 255, 255, 0.11)",
+      "result": "Approved shared native color token replaces the Hybrid-only dependency. No general public NAGT border control exists; do not repurpose legacy code/reaction controls. Native token values may vary; integrated runtime appearance remains pending."
+    },
+    {
+      "area": "Hybrid layout",
+      "result": "Exclude the tested app-mount has(right-panel)::after border-shadow rule; Hybrid source owner integrates it separately."
+    },
+    {
+      "area": "Scope",
+      "result": "All new rules are scoped under app-mount and tested component ancestors. Existing baseline selectors and source order remain byte-exact."
+    }
+  ],
+  "coverage": {
+    "shop": [
+      "Featured",
+      "Orbs",
+      "Browse filter shells",
+      "Existing Game Shops inheriting the tested shared component"
+    ],
+    "futureGames": "Coverage is inherited only where future routes reuse the tested standalone component and structural class-prefix families.",
+    "voice": [
+      "Private/server call structural containers",
+      "Empty voice structural container and decorative gradient"
+    ],
+    "devTools": [
+      "Docked root tint",
+      "Named panel/header/tab/menu/toolbar/table structure",
+      "Header/table cell paint",
+      "Outer/resize-handle framing",
+      "Scoped header gradient and dividers"
+    ],
+    "artworkPolicy": "No new background-image reset, recursive descendant reset, product-card rule, video/preview removal, or per-game implementation."
+  },
+  "validation": {
+    "phase1CoreByteExactPrefixPreserved": true,
+    "unresolvedIdentifiersRetained": 46,
+    "unresolvedInventory": "migration/phase1-selector-report.json full.retainedUnresolved; all names/reasons retained unchanged",
+    "newPublicVariables": [],
+    "newHybridVariableReferencesInSharedSource": [],
+    "beforePerformanceCounts": {
+      "backdropFilterDeclarations": 15,
+      "filterDeclarations": 1,
+      "hasSelectors": 10
+    },
+    "afterPerformanceCounts": {
+      "backdropFilterDeclarations": 15,
+      "filterDeclarations": 1,
+      "hasSelectors": 10
+    },
+    "newRuleGroups": 14,
+    "newDeclarationCount": 20,
+    "sourceBraceInventoryBalanced": true,
+    "buildPerformedBySourceIntegrationTask": false,
+    "generatedBuildVerified": true,
+    "developmentRevision": "0073abfb1fd1e7b7",
+    "installedFilesModified": false,
+    "integratedRuntimeVerification": "Pending rebuilt NAGT/Hybrid runtime checks; the user-tested standalone tail is provenance, not a pass for the new import-based build."
+  }
+}

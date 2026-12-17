@@ -1,4 +1,4 @@
-.appMount__51fd7 {
+.appMount_gEkNtR {
   background: transparent;
 
   background-image: var(--theme-background-image);
@@ -7,13 +7,13 @@
   background-repeat: var(--theme-background-repeat, no-repeat);
 }
 
-.app__160d8 {
+.app_QbT-Jy {
 
   background: transparent;
 
 }
 
-.bg__960e4 {
+.bg_Fd0FEH {
 
   background: var(--theme-transparency);
 
@@ -23,13 +23,13 @@
 
 }
 
-.wrapper_ef3116 {
+.wrapper_5dqHTG {
 
   background: transparent;
 
 }
 
-.panels__5e434 {
+.panels_pog62O {
 
   display: flex;
 
@@ -39,7 +39,7 @@
 
 }
 
-#app-mount .panels__5e434::before {
+#app-mount .panels_pog62O::before {
 
   content: "";
 
@@ -65,79 +65,79 @@
 
 }
 
-.sidebar_c48ade:after {
+.sidebar_pog62O:after {
 
   background: transparent;
 
 }
 
-.container__2637a {
+.container_H5ozaj {
 
   background: transparent;
 
 }
 
-.chat_f75fb0 {
+.chat_z_gUBg {
 
   background: transparent;
 
 }
 
-.chatContent_f75fb0 {
+.chatContent_z_gUBg {
 
   background: transparent;
 
 }
 
-.themed__9293f {
+.themed_ybUK7Z {
 
   background: transparent !important;
 
 }
 
-.container_c8ffbb {
+.container_86es0b {
 
   background: transparent;
 
 }
 
-.members_c8ffbb {
+.members_86es0b {
 
   background: transparent;
 
 }
 
-.channelTextArea_f75fb0 {
+.channelTextArea_z_gUBg {
 
   background: var(--naat-glass-composer);
 
 }
 
-.themedBackground__74017 {
+.themedBackground_2x8-Qn {
 
   background: transparent;
 
 }
 
-.privateChannels__35e86 {
+.privateChannels_u88IQl {
 
   background: transparent;
 
 }
 
-.scroller__99e7c {
+.scroller_Bce46W {
 
   background: transparent;
 
 }
 
-.children__9293f:after {
+.children_ybUK7Z:after {
 
   background: transparent;
 
 }
 
-.wrapper_ef3116 {
+.wrapper_5dqHTG {
 
   width: var(--server-listing-width);
 
@@ -149,7 +149,7 @@
 
 }
 
-.wrapper_ef3116 .scroller_ef3116 {
+.wrapper_5dqHTG .scroller_5dqHTG {
 
   display: flex;
 
@@ -161,7 +161,7 @@
 
 }
 
-.tree_ef3116 .stack_dbd263 {
+.tree_5dqHTG .stack_TWWX0S {
 
   display: flex !important;
 
@@ -171,7 +171,7 @@
 
 }
 
-.stack_dbd263 .listItem__650eb:not(.wrapper__48112 .listItem__650eb) {
+.stack_TWWX0S .listItem_rwEpIL:not(.wrapper__48112 .listItem_rwEpIL) {
 
   width: initial;
 
@@ -181,13 +181,13 @@
 
 }
 
-.stack_dbd263 .wrapper__48112 .listItem__650eb {
+.stack_TWWX0S .wrapper__48112 .listItem_rwEpIL {
 
   width: initial;
 
 }
 
-.scroller_ef3116 > .listItem__650eb {
+.scroller_5dqHTG > .listItem_rwEpIL {
 
   width: 100%;
 
@@ -209,31 +209,31 @@
 
 }
 
-.wrapper__58105 {
+.wrapper__o8_Xq {
 
   overflow: visible !important;
 
 }
 
-.wrapper__58105.overlay__58105 {
+.wrapper__o8_Xq.overlay__o8_Xq {
 
   width: 100% !important;
 
 }
 
-.overlay__58105 {
+.overlay__o8_Xq {
 
   top: initial !important;
 
 }
 
-.stack_dbd263.scroller_ef3116.none_d125d2.scrollerBase_d125d2 {
+.stack_TWWX0S.scroller_5dqHTG.none_tqapBM.scrollerBase_tqapBM {
 
   justify-content: center;
 
 }
 
-.itemsContainer_ef3116 .stack_dbd263 {
+.itemsContainer_ef3116 .stack_TWWX0S {
 
   display: flex !important;
 
@@ -245,7 +245,7 @@
 
 }
 
-.wrapper__67dba .stack_dbd263 {
+.wrapper__67dba .stack_TWWX0S {
 
   display: initial !important;
 
@@ -257,7 +257,7 @@
 
 }
 
-.tutorialContainer__1f388 {
+.tutorialContainer_1IyMuq {
 
   display: flex;
 
@@ -267,15 +267,15 @@
 
 }
 
-.stack_dbd263 .wrapper__48112 {
+.stack_TWWX0S .wrapper__48112 {
 
   width: fit-content !important;
 
 }
 
-.stack_dbd263.scroller_ef3116.none_d125d2.scrollerBase_d125d2
+.stack_TWWX0S.scroller_5dqHTG.none_tqapBM.scrollerBase_tqapBM
 
-  > .listItem__650eb {
+  > .listItem_rwEpIL {
 
   margin-bottom: 8px;
 
@@ -293,17 +293,17 @@
 
 }
 
-.stack_dbd263.scroller_ef3116.none_d125d2.scrollerBase_d125d2:last-child
+.stack_TWWX0S.scroller_5dqHTG.none_tqapBM.scrollerBase_tqapBM:last-child
 
-  .listItem__650eb {
+  .listItem_rwEpIL {
 
   width: initial;
 
 }
 
-.stack_dbd263.scroller_ef3116.none_d125d2.scrollerBase_d125d2:last-child
+.stack_TWWX0S.scroller_5dqHTG.none_tqapBM.scrollerBase_tqapBM:last-child
 
-  .listItem__650eb
+  .listItem_rwEpIL
 
   .pill__5bc7e {
 
@@ -311,25 +311,25 @@
 
 }
 
-.wrapper__48112.isExpanded__48112 .listItem__650eb {
+.wrapper__48112.isExpanded_RTMSuZ .listItem_rwEpIL {
 
   width: 100% !important;
 
 }
 
-.stack_dbd263.scroller_ef3116.none_d125d2.scrollerBase_d125d2
+.stack_TWWX0S.scroller_5dqHTG.none_tqapBM.scrollerBase_tqapBM
 
   > div
 
-  .listItem__650eb
+  .listItem_rwEpIL
 
-  .pill_ed9a5f.wrapper__58105 {
+  .pill_ed9a5f.wrapper__o8_Xq {
 
   display: none !important;
 
 }
 
-.wrapper__48112.isExpanded__48112 .stack_dbd263 {
+.wrapper__48112.isExpanded_RTMSuZ .stack_TWWX0S {
 
   height: fit-content !important;
 
@@ -339,13 +339,13 @@
 
 }
 
-.wrapper__48112.isExpanded__48112 .listItem__650eb {
+.wrapper__48112.isExpanded_RTMSuZ .listItem_rwEpIL {
 
   width: 100%;
 
 }
 
-.wrapper__48112.isExpanded__48112 .stack_dbd263 {
+.wrapper__48112.isExpanded_RTMSuZ .stack_TWWX0S {
 
   overflow: visible;
 
@@ -357,25 +357,25 @@
 
 }
 
-.tutorialContainer__1f388 .listItem__650eb .pill__1f388.wrapper__58105 {
+.tutorialContainer_1IyMuq .listItem_rwEpIL .pill__1f388.wrapper__o8_Xq {
 
   display: none;
 
 }
 
-.wrapper__6e9f8 .childWrapper__6e9f8.childWrapperNoHoverBg__6e9f8 svg {
+.wrapper_JJ-hgR .childWrapper_JJ-hgR.childWrapperNoHoverBg_JJ-hgR svg {
 
   display: none;
 
 }
 
-.listItemWrapper__91816
+.listItemWrapper_tQErD4
 
-  .wrapper_cc5dd2
+  .wrapper_hqZPsU
 
-  .wrapper__6e9f8
+  .wrapper_JJ-hgR
 
-  .childWrapper__6e9f8.childWrapperNoHoverBg__6e9f8 {
+  .childWrapper_JJ-hgR.childWrapperNoHoverBg_JJ-hgR {
 
   background-image: var(--home-icon-image);
 
@@ -387,85 +387,85 @@
 
 }
 
-.tutorialContainer__1f388
+.tutorialContainer_1IyMuq
 
-  .wrapper_cc5dd2
+  .wrapper_hqZPsU
 
-  .wrapper__6e9f8
+  .wrapper_JJ-hgR
 
-  .childWrapper__6e9f8.childWrapperNoHoverBg__6e9f8 {
+  .childWrapper_JJ-hgR.childWrapperNoHoverBg_JJ-hgR {
 
   background-color: transparent;
 
 }
 
-.folderGroup__48112 {
+.folderGroup_RTMSuZ {
 
   width: 54px !important;
 
 }
 
-.stack_dbd263.folderGuildsList__48112 {
+.stack_TWWX0S.folderGuildsList_RTMSuZ {
 
   gap: 0px !important;
 
 }
 
-.folderGroupBackground__48112 {
+.folderGroupBackground_RTMSuZ {
 
   left: 3px;
 
 }
 
-.unreadMentionsIndicatorTop_ef3116 {
+.unreadMentionsIndicatorTop_5dqHTG {
 
   justify-self: center;
 
 }
 
-.wrapper_ef3116 .scroller_ef3116 {
+.wrapper_5dqHTG .scroller_5dqHTG {
 
   justify-content: center;
 
 }
 
-.tabBody__133bf {
+.tabBody_zrUwGA {
 
   background: transparent;
 
 }
 
-.container__133bf {
+.container_zrUwGA {
 
   background: transparent;
 
 }
 
-.member_c8ffbb {
+.member_86es0b {
 
   background-color: transparent;
 
 }
 
-.nowPlayingColumn__133bf {
+.nowPlayingColumn_zrUwGA {
 
   background-color: transparent;
 
 }
 
-.container__7d20c {
+.container_GNEh_C {
 
   background-color: transparent;
 
 }
 
-.wrapper_d852db {
+.wrapper_gFyPwI {
 
   background: transparent;
 
 }
 
-.wrapper_fc8177 {
+.wrapper_oITdBA {
 
   background: transparent;
 
@@ -477,7 +477,7 @@
 
    from the working NAAT checkpoint only where that reference has no equivalent. */
 
-#app-mount :is(.standardSidebarView__23e6b, .container_abd9a8, .container__9a9f9) {
+#app-mount :is(.standardSidebarView_jnk11m, .container_NdjzJd, .container_aTnRjo) {
 
   background-color: var(--naat-glass-settings);
 
@@ -487,27 +487,27 @@
 
    needs :has(); inner settings containers share their shell's tint. */
 
-#app-mount :is(.container__8a031, .root__49fc1):has(.sidebar__409aa, .modalContentInner_e44912) {
+#app-mount :is(.container_dvN-MP, .root__KoJTP):has(.sidebar_cR4ic2, .modalContentInner__F9ieB) {
 
   background-color: var(--naat-glass-settings);
 
 }
 
-#app-mount :is(.standardSidebarView__23e6b, .container__8a031, .root__49fc1) :is(.container_abd9a8, .container__9a9f9),
+#app-mount :is(.standardSidebarView_jnk11m, .container_dvN-MP, .root__KoJTP) :is(.container_NdjzJd, .container_aTnRjo),
 
-#app-mount :is(.layer__960e4, .sidebarRegion__23e6b, .sidebarRegionScroller__23e6b,
+#app-mount :is(.layer_Fd0FEH, .sidebarRegion_jnk11m, .sidebarRegionScroller_jnk11m,
 
-  .contentRegion__23e6b, .contentRegionScroller__23e6b, .sidebar__409aa,
+  .contentRegion_jnk11m, .contentRegionScroller_jnk11m, .sidebar_cR4ic2,
 
-  .fixedContent__409aa, .content_e9e3ed, .contentHeader_e9e3ed,
+  .fixedContent_cR4ic2, .content_3Rvb29, .contentHeader_3Rvb29,
 
-  .modalContentInner_e44912, .modalBg_b824c5, .modalContent_b824c5, .modalContent__8fb25) {
+  .modalContentInner__F9ieB, .modalBg_hFq1lM, .modalContent_hFq1lM, .modalContent__8fb25) {
 
   background-color: transparent;
 
 }
 
-.fixedContent__409aa::after {
+.fixedContent_cR4ic2::after {
 
   background: transparent;
 
@@ -515,39 +515,39 @@
 
 /* Persistent routes and profile/sidebar surfaces use the shared wallpaper blur. */
 
-#app-mount :is(.aside_f58343, .user-profile-sidebar, .user-profile-sidebar-redesign,
+#app-mount :is(.aside_HbUF2J, .user-profile-sidebar, .user-profile-sidebar-redesign,
 
-  .container__955a3, .applicationStore_f07d62, .container__551b0,
+  .container_ZTJWQo, .applicationStore_6U3jXZ, .container_GQJi50,
 
-  .page_c791b2, .container__89463) {
+  .page_zjGJlN, .container_rhYbEd) {
 
   background-color: var(--naat-glass-page);
 
 }
 
-#app-mount :is(.aside_f58343, .user-profile-sidebar, .user-profile-sidebar-redesign) :is(.container_a823cd, .scrollerBase_d125d2),
+#app-mount :is(.aside_HbUF2J, .user-profile-sidebar, .user-profile-sidebar-redesign) :is(.container_a823cd, .scrollerBase_tqapBM),
 
-#app-mount :is(.nowPlayingColumn__133bf, .container__7d20c, .scroller__7d20c),
+#app-mount :is(.nowPlayingColumn_zrUwGA, .container_GNEh_C, .scroller_GNEh_C),
 
-#app-mount .interactive_bf1984 .inset_bf1984 {
+#app-mount .interactive_ERB-Vv .inset_ERB-Vv {
 
   background-color: transparent;
 
 }
 
-#app-mount :is(.aside_f58343, .user-profile-sidebar, .user-profile-sidebar-redesign) .activity__5be3e,
+#app-mount :is(.aside_HbUF2J, .user-profile-sidebar, .user-profile-sidebar-redesign) .activity__5be3e,
 
-#app-mount .cardsList__9d597 > .firstCardContainer__9d597 > article {
+#app-mount .cardsList_M2WrKU > .firstCardContainer_M2WrKU > article {
 
   background-color: var(--naat-glass-activity);
 
 }
 
-#app-mount .activity__5be3e :is(.body__5be3e, .footer__5be3e),
+#app-mount .activity__5be3e :is(.body_NOlkhE, .footer_NOlkhE),
 
-#app-mount .firstCardContainer__9d597 :is(.clickableContainer__39ec2, .focusTarget__54e4b,
+#app-mount .firstCardContainer_M2WrKU :is(.clickableContainer_Bu4Al8, .focusTarget_EEwkB0,
 
-  .overlay_0bea0, .card__39ec2, .card__9d597, .header__39ec2, .body__39ec2, .actions__39ec2) {
+  .overlay_0bea0, .card_Bu4Al8, .card_M2WrKU, .header_Bu4Al8, .body_Bu4Al8, .actions_Bu4Al8) {
 
   background-color: transparent;
 
@@ -555,15 +555,15 @@
 
 /* Quest artwork is retained; only the tile and its known structural layers change. */
 
-#app-mount :is(.questHomePage__1add6, .container_a56260, .contentContainer_a56260,
+#app-mount :is(.questHomePage_iar92T, .container_a56260, .contentContainer_a56260,
 
-  .headerBar__1a9ce, .overlay_b5b7aa, .container_b5b7aa, .container__956c6) {
+  .headerBar_tSk_LE, .overlay_CXA5dw, .container_CXA5dw, .container_clpvxq) {
 
   background-color: transparent;
 
 }
 
-#app-mount :is(.shelfCard_c676ef, .questTile__60f82) {
+#app-mount :is(.shelfCard_c676ef, .questTile_e8rJ7m) {
 
   background-color: var(--naat-glass-quest);
 
@@ -573,33 +573,33 @@
 
    banners, preview artwork and product images are deliberately not targeted. */
 
-#app-mount .shop__6db1d {
+#app-mount .shop_Mqg79R {
 
   background: var(--naat-glass-page) !important;
 
 }
 
-#app-mount :is(.shop__08415, .content__08415, .shopFullscreen__08415, .shopScroll__6db1d,
+#app-mount :is(.shop_XBXDcd, .content__08415, .shopFullscreen__08415, .shopScroll_Mqg79R,
 
-  .shopScroll__1feb0, .shopViewWrapper__6db1d, .pageWrapper__6db1d, .page__1feb0,
+  .shopScroll_4Qm5zV, .shopViewWrapper_Mqg79R, .pageWrapper__6db1d, .page_4Qm5zV,
 
   .shopScrollBackgroundPrimary__28f1d, .pageWrapperBackgroundPrimary__36469),
 
-#app-mount .shopViewWrapper__6db1d .scrollerBase_d125d2,
+#app-mount .shopViewWrapper_Mqg79R .scrollerBase_tqapBM,
 
-#app-mount .productCardContainer_fcbddd :is(.darkCardBackground_c3d04b, .lightCardBackground_c3d04b, .cardBackground_c23530) {
+#app-mount .productCardContainer_UGbKo5 :is(.darkCardBackground_c3d04b, .lightCardBackground_c3d04b, .cardBackground_c23530) {
 
   background: transparent !important;
 
 }
 
-#app-mount .productCardContainer_fcbddd {
+#app-mount .productCardContainer_UGbKo5 {
 
   background-color: var(--naat-glass-shop);
 
 }
 
-#app-mount .footerGradient_fcbddd {
+#app-mount .footerGradient_UGbKo5 {
 
   --background-base-lowest: var(--naat-glass-shop);
 
@@ -611,23 +611,23 @@
   backdrop-filter: blur(var(--naat-glass-blur)) !important;
   -webkit-backdrop-filter: blur(var(--naat-glass-blur)) !important;
 }
-/* Members is also mounted directly inside Server Settings, without page_c791b2.
+/* Members is also mounted directly inside Server Settings, without page_zjGJlN.
 
    Match its exact structural classes rather than depending on that route. */
 
-#app-mount :is(.container_c791b2, .header_c791b2, .horizontalScroller__09a38,
+#app-mount :is(.container_zjGJlN, .header_zjGJlN, .horizontalScroller_-blG2T,
 
-  .searchHeaderContainer__98d1c, .loaderContainer__09a38, .paginationContainer_e8f197,
+  .searchHeaderContainer_JVBo8P, .loaderContainer_-blG2T, .paginationContainer_nkD26S,
 
-  .saveNoticeContainer__7796e, .table_b4ec0b, .memberRowContainer__71c22),
+  .saveNoticeContainer_UyQMSC, .table_wQNMVz, .memberRowContainer_DC2Jmc),
 
-#app-mount .container_c791b2 .scrollerBase_d125d2 {
+#app-mount .container_zjGJlN .scrollerBase_tqapBM {
 
   background: transparent !important;
 
 }
 
-#app-mount .mainTableContainer__09a38 {
+#app-mount .mainTableContainer_-blG2T {
 
   background: var(--naat-glass-card);
 
@@ -635,33 +635,33 @@
 
 /* Channels & Roles: one route tint; structural scrollers and headers share it. */
 
-#app-mount .container__0b563 {
+#app-mount .container_xTP3zy {
 
   background: var(--naat-glass-page) !important;
 
 }
 
-#app-mount :is(.pageBody__41ed7, .header__0b563),
+#app-mount :is(.pageBody_fTKmdS, .header_xTP3zy),
 
-#app-mount .container__0b563 :is(.chat_f75fb0, .scroller__5d7c9, .pageBody__5d7c9) {
+#app-mount .container_xTP3zy :is(.chat_z_gUBg, .scroller_pHGfKY, .pageBody_pHGfKY) {
 
   background: transparent !important;
 
 }
 
-#app-mount .optionButtonWrapper__270d7 {
+#app-mount .optionButtonWrapper_87WSWY {
 
   background: var(--naat-glass-card);
 
 }
 
-#app-mount .optionButtonWrapper__270d7:hover {
+#app-mount .optionButtonWrapper_87WSWY:hover {
 
   background: var(--maru-message-background-hover);
 
 }
 
-#app-mount .optionButtonWrapper__270d7.selected__270d7 {
+#app-mount .optionButtonWrapper_87WSWY.selected_87WSWY {
 
   background: var(--maru-accent-soft);
 
@@ -669,29 +669,29 @@
 
 }
 
-#app-mount .optionButton__270d7 {
+#app-mount .optionButton_87WSWY {
 
   background: transparent;
 
 }
 
-#app-mount :is(.checkIcon__270d7, .memberCount__270d7) {
+#app-mount :is(.checkIcon_87WSWY, .memberCount_87WSWY) {
 
   background-color: var(--maru-accent);
 
 }
 
-#app-mount .applicationStore_f07d62 :is(.scroller__244e5, .mainPageScroller__80907, .homeWrapper__0920e),
+#app-mount .applicationStore_6U3jXZ :is(.scroller__244e5, .mainPageScroller_IRnLy8, .homeWrapper_8iSxT3),
 
-#app-mount .container__23ba6 :is(.header_c04f35, .footer_c04f35, .templatesList_c04f35, .optionsList__78f69),
+#app-mount .container__23ba6 :is(.header_mZNRSI, .footer_mZNRSI, .templatesList_mZNRSI, .optionsList__78f69),
 
-#app-mount :is(.container_a592e1, .scroller__23746, .content_b6bcee, .headerBar__8a7fc,
+#app-mount :is(.container_I4BhVZ, .scroller_jkJlMe, .content_YXXVAo, .headerBar_Y0eJLL,
 
-  .container__710ee, .container__05cdc),
+  .container__710ee, .container_EZ4ivi),
 
-#app-mount .page_c791b2 .content_f75fb0,
+#app-mount .page_zjGJlN .content_z_gUBg,
 
-#app-mount .container__89463 :is(.contentContainer__89463, .sidebarContainer__89463, .toolbar__89463) {
+#app-mount .container_rhYbEd :is(.contentContainer_rhYbEd, .sidebarContainer_rhYbEd, .toolbar_rhYbEd) {
 
   background-color: transparent;
 
@@ -699,21 +699,21 @@
 
 /* Repeated cards and rows are tint only, including events and Channels & Roles. */
 
-#app-mount :is(.interactive_bf1984, .emptyCard__7e549, .card__4cb8a,
+#app-mount :is(.interactive_ERB-Vv, .emptyCard_-7KzVR, .card_BTjcfU,
 
-  .card__88264, .previewCard_f70348, .container_bc0d35, .channelRow_e4503a,
+  .card__88264, .previewCard_f70348, .container_oQmK1h, .channelRow_kU9idL,
 
-  .card__73069, .cardPrimary__73069, .cardWrapper_aae012),
+  .card__73069, .cardPrimary__73069, .cardWrapper_rh88Fa),
 
-#app-mount .applicationStore_f07d62 .card__5b393,
+#app-mount .applicationStore_6U3jXZ .card_ualTdV,
 
 #app-mount .container__23ba6 .container_eb2cd2,
 
-#app-mount .container__0b563 :is(.prompt__5d7c9, .profileCard__5d7c9),
+#app-mount .container_xTP3zy :is(.prompt_pHGfKY, .profileCard_pHGfKY),
 
-#app-mount .container__89463 :is(.container__5573a, .container__3f864,
+#app-mount .container_rhYbEd :is(.container_POHM-Y, .container_7bz1_m,
 
-  .container__1dc40, .container__58c46, .container__2281b, .subscription_d970da) {
+  .container_DV7fsY, .container_29CVSE, .container_eaOsIW, .subscription_d970da) {
 
   background-color: var(--naat-glass-card);
 
@@ -723,15 +723,15 @@
 
    as well, or add another filter to headers, footers, cards or picker tabs. */
 
-#app-mount :is(.root__49fc1, .container__8a031,
+#app-mount :is(.root__KoJTP, .container_dvN-MP,
 
-  .contentWrapper__08434, .autocomplete__13533, .popout_a16aea, .popout__3f413,
+  .contentWrapper_58b0l2, .autocomplete_CAMiwx, .popout_uFkqU2, .popout__3f413,
 
-  .popout_af3b89, .messagesPopoutWrap__432f4, .container__9497c,
+  .popout_R0WNX5, .messagesPopoutWrap_6bgemo, .container__9497c,
 
-  .tooltip_fa450d, .container_d9c882, .quickswitcher_ac6cb0, .container__8e86a),
+  .tooltip_ZDdyhE, .container_c0tu5x, .quickswitcher_a1DYes, .container_eA1aKY),
 
-#app-mount .wrapper_c0e32c:not(.emojiPickerHasTabWrapper_c0e32c),
+#app-mount .wrapper_-sZhZn:not(.emojiPickerHasTabWrapper_-sZhZn),
 
 #app-mount .user-profile-popout:not(.custom-user-profile-theme) {
 
@@ -771,37 +771,37 @@
 
    its scroller and options; never add filters to individual option rows. */
 
-#app-mount .wrapper_a16aea.wrapper__72c38 {
+#app-mount .wrapper_uFkqU2.wrapper_UcGqzv {
 
   background: var(--naat-glass-card);
 
 }
 
-#app-mount .select_a16aea {
+#app-mount .select_uFkqU2 {
 
   background: transparent;
 
 }
 
-#app-mount :is(.popout_a16aea, .popout__3f413) {
+#app-mount :is(.popout_uFkqU2, .popout__3f413) {
 
   background: var(--maru-select-background) !important;
 
 }
 
-#app-mount :is(.popout_a16aea, .popout__3f413) :is(.scrollerBase_d125d2, .option_a16aea, [role="option"]) {
+#app-mount :is(.popout_uFkqU2, .popout__3f413) :is(.scrollerBase_tqapBM, .option_uFkqU2, [role="option"]) {
 
   background: transparent;
 
 }
 
-#app-mount :is(.popout_a16aea, .popout__3f413) :is(.option_a16aea, [role="option"]):hover {
+#app-mount :is(.popout_uFkqU2, .popout__3f413) :is(.option_uFkqU2, [role="option"]):hover {
 
   background: var(--naat-glass-card);
 
 }
 
-#app-mount :is(.popout_a16aea, .popout__3f413) :is(.option_a16aea, [role="option"])[aria-selected="true"] {
+#app-mount :is(.popout_uFkqU2, .popout__3f413) :is(.option_uFkqU2, [role="option"])[aria-selected="true"] {
 
   background: var(--maru-accent-soft);
 
@@ -809,7 +809,7 @@
 
 /* Profile internals inherit glass without erasing custom profile artwork. */
 
-#app-mount .outer_c0bea0:not(.custom-user-profile-theme) {
+#app-mount .outer_P1YEjQ:not(.custom-user-profile-theme) {
 
   --profile-gradient-primary-color: transparent;
 
@@ -827,13 +827,13 @@
 
 /* Known embedded overlay shells share their outer surface. */
 
-#app-mount .root__49fc1 :is(.container__8a031, .quickswitcher_ac6cb0),
+#app-mount .root__KoJTP :is(.container_dvN-MP, .quickswitcher_a1DYes),
 
-#app-mount .container__8a031 .root__49fc1,
+#app-mount .container_dvN-MP .root__KoJTP,
 
-#app-mount .contentWrapper__08434 .wrapper_c0e32c,
+#app-mount .contentWrapper_58b0l2 .wrapper_-sZhZn,
 
-#app-mount .container__9497c .messagesPopoutWrap__432f4 {
+#app-mount .container__9497c .messagesPopoutWrap_6bgemo {
 
   background-color: transparent;
 
@@ -841,19 +841,19 @@
 
 }
 
-#app-mount :is(.header__49fc1, .footer__49fc1, .modalBody_b824c5,
+#app-mount :is(.header__KoJTP, .footer__KoJTP, .modalBody_hFq1lM,
 
   .modalFooter_ababa2, .modalFooter__2bb83, .contentFooterPortrait_e40371,
 
-  .section__8a031, .header__8a031, .sectionHidden__8a031, .bodySpacerTop__8a031,
+  .section_dvN-MP, .header_dvN-MP, .sectionHidden_dvN-MP, .bodySpacerTop_dvN-MP,
 
-  .body__8a031, .bodySpacerBottom__8a031, .actionBar__8a031, .bodyInner__8a031,
+  .body_dvN-MP, .bodySpacerBottom_dvN-MP, .actionBar_dvN-MP, .bodyInner_dvN-MP,
 
-  .emojiPicker_c0e32c, .header_c0e32c, .header__8ef02, .header_fed6d3,
+  .emojiPicker_-sZhZn, .header_-sZhZn, .header_WSRqCO, .header_rfDq2B,
 
-  .header__432f4, .footer__432f4, .popoutContentWrapper_af3b89, .interactionsContainer_af3b89),
+  .header_6bgemo, .footer_6bgemo, .popoutContentWrapper_R0WNX5, .interactionsContainer_R0WNX5),
 
-#app-mount .autocomplete__13533 .wrapper_b1e4f3 {
+#app-mount .autocomplete_CAMiwx .wrapper_mTknAg {
 
   background-color: transparent;
 
@@ -861,61 +861,61 @@
 
 }
 
-.channelAttachmentArea_b77158 {
+.channelAttachmentArea_iH8bsl {
 
   background-color: transparent;
 
 }
 
-.upload_aa605f {
+.upload_JyxBSo {
 
   background-color: transparent;
 
 }
 
-.guildSeparator__252b6 {
+.guildSeparator_3WHVfy {
 
   display: none;
 
 }
 
-.searchBar__5ec2f {
+.searchBar_wVFOQW {
 
   background-color: transparent;
 
 }
 
-.embedFull__623de {
+.embedFull_XyW1ZT {
 
   background-color: var(--embed-background-transparency);
 
 }
 
-.footer__4d95d {
+.footer_BOOBu- {
 
   background: transparent;
 
 }
 
-.textContainer__4d95d {
+.textContainer_BOOBu- {
 
   background-color: var(--code-markup-background-color);
 
 }
 
-.codeView__4d95d {
+.codeView_BOOBu- {
 
   background-color: transparent;
 
 }
 
-.container__0f2e8 {
+.container_g7esM5 {
 
   background-color: transparent !important;
 
 }
 
-.panel__5dec7 {
+.panel_8eCwJY {
 
   background-color: transparent !important;
 
@@ -927,93 +927,93 @@
 
 }
 
-.root_bfe55a {
+.root_rTsZa_ {
 
   background: transparent;
 
 }
 
-.wrapper_cb9592 {
+.wrapper_hbKzX7 {
 
   background: transparent;
 
 }
 
-.callContainer_cb9592 {
+.callContainer_hbKzX7 {
 
   background: transparent;
 
 }
 
-.resizeHandle__01ae2 {
+.resizeHandle_FrbQJp {
 
   background: transparent;
 
 }
 
-.container__01ae2 {
+.container_FrbQJp {
 
   background: transparent;
 
 }
 
-.chatLayerWrapper__01ae2 {
+.chatLayerWrapper_FrbQJp {
 
   background: transparent;
 
 }
 
-.channelChatWrapper_cb9592 {
+.channelChatWrapper_hbKzX7 {
 
   background: transparent;
 
 }
 
-.container_f369db {
+.container_BkGrJJ {
 
   background: transparent;
 
 }
 
-.mainCard_f369db {
+.mainCard_BkGrJJ {
 
   background: var(--naat-glass-card);
 
 }
 
-.container_faa96b:hover {
+.container_SOY5H6:hover {
 
   background: var(--naat-glass-activity);
 
 }
 
-.membersWrap_c8ffbb {
+.membersWrap_86es0b {
 
   background-color: transparent;
 
 }
 
-.privateChannels_e6b769 {
+.privateChannels_u88IQl {
 
   background: none;
 
 }
 
-.chatGradient__36d07 {
+.chatGradient_8AE1Qq {
 
   background: none;
 
 }
 
-.chatTypingGradientAtBottom__36d07,
+.chatTypingGradientAtBottom_8AE1Qq,
 
-.chatTypingGradientNotAtBottom__36d07 {
+.chatTypingGradientNotAtBottom_8AE1Qq {
 
   background: none;
 
 }
 
-.sidebar__5e434:after {
+.sidebar_pog62O:after {
 
   background: transparent;
 
@@ -1025,19 +1025,19 @@
 
 }
 
-.titleContainer_e29cd7 {
+.titleContainer_7NrAL2 {
 
   background-color: transparent;
 
 }
 
-.header_c6bf1b {
+.header_tLZg6c {
 
   background-color: transparent;
 
 }
 
-.scroller__53543 {
+.scroller_EDKX0U {
 
   background-color: transparent;
 
@@ -1047,7 +1047,7 @@
 
    No backdrop filter on messages, embeds, attachments or message hover states. */
 
-#app-mount .wrapper_c19a55 {
+#app-mount .wrapper_2i8Bfm {
 
   margin-inline: var(--maru-message-margin-left) var(--maru-message-margin-right);
 
@@ -1063,33 +1063,33 @@
 
 }
 
-#app-mount .wrapper_c19a55:hover {
+#app-mount .wrapper_2i8Bfm:hover {
 
   background-color: var(--maru-message-background-hover);
 
 }
 
-.full-motion .wrapper_c19a55 {
+.full-motion .wrapper_2i8Bfm {
 
   transition: background-color 300ms ease;
 
 }
 
-#app-mount .wrapper_c19a55:not(.groupStart__5126c),
+#app-mount .wrapper_2i8Bfm:not(.groupStart_SY_P2T),
 
-#app-mount .wrapper_c19a55.compact_c19a55 {
+#app-mount .wrapper_2i8Bfm.compact_2i8Bfm {
 
   margin-block-start: var(--maru-message-row-gap);
 
 }
 
-#app-mount .cozy_c19a55 .timestamp_c19a55.alt_c19a55 {
+#app-mount .cozy_2i8Bfm .timestamp_2i8Bfm.alt_2i8Bfm {
 
   inset-inline-start: -62px;
 
 }
 
-#app-mount .wrapper_c19a55 .avatar_c19a55 {
+#app-mount .wrapper_2i8Bfm .avatar_2i8Bfm {
 
   width: 40px;
 
@@ -1103,7 +1103,7 @@
 
 }
 
-#app-mount .wrapper_c19a55 .avatarDecoration_c19a55 {
+#app-mount .wrapper_2i8Bfm .avatarDecoration_2i8Bfm {
 
   inset-block-start: -2px;
 
@@ -1111,13 +1111,13 @@
 
 }
 
-#app-mount .hasReply_c19a55 .avatar_c19a55 {
+#app-mount .hasReply_2i8Bfm .avatar_2i8Bfm {
 
   inset-block-start: 28px;
 
 }
 
-#app-mount .hasReply_c19a55 .avatarDecoration_c19a55 {
+#app-mount .hasReply_2i8Bfm .avatarDecoration_2i8Bfm {
 
   inset-block-start: 26px;
 
@@ -1125,7 +1125,7 @@
 
 /* Embedded messages use the reference's smaller gutter. */
 
-#app-mount .message_fd14e0 {
+#app-mount .message_LE5yVN {
 
   padding: 0;
 
@@ -1135,13 +1135,13 @@
 
 }
 
-#app-mount :is(.message_fd14e0, .withFooter__44c9a) .wrapper_c19a55 {
+#app-mount :is(.message_LE5yVN, .withFooter_CKGXbh) .wrapper_2i8Bfm {
 
   margin-inline: 48px 0;
 
 }
 
-#app-mount .wrapper_c19a55:is(.mentioned__5126c, .replying__5126c) {
+#app-mount .wrapper_2i8Bfm:is(.mentioned_SY_P2T, .replying_SY_P2T) {
 
   border-color: color-mix(in srgb, var(--maru-accent) var(--maru-reply-glow-border-opacity), transparent);
 
@@ -1151,7 +1151,7 @@
 
 }
 
-#app-mount .wrapper_c19a55:is(.mentioned__5126c, .replying__5126c)::before {
+#app-mount .wrapper_2i8Bfm:is(.mentioned_SY_P2T, .replying_SY_P2T)::before {
 
   display: none;
 
@@ -1235,23 +1235,23 @@
 
    These classes are taken from Translucence; no button-wide recoloring. */
 
-#app-mount .lookFilled__201d5.colorBrand__201d5,
+#app-mount .lookFilled_9OQtot.colorBrand_9OQtot,
 
-#app-mount .button_a22cb0.primary_a22cb0 {
+#app-mount .button_F7qvhY.primary_F7qvhY {
 
   background-color: var(--maru-accent);
 
 }
 
-#app-mount .lookFilled__201d5.colorBrand__201d5:hover,
+#app-mount .lookFilled_9OQtot.colorBrand_9OQtot:hover,
 
-#app-mount .button_a22cb0.primary_a22cb0:hover {
+#app-mount .button_F7qvhY.primary_F7qvhY:hover {
 
   background-color: var(--maru-accent-hover);
 
 }
 
-#app-mount .checkboxOption__714a9[data-selected] .checkboxIndicator__714a9 {
+#app-mount .checkboxOption_vTUVyc[data-selected] .checkboxIndicator_vTUVyc {
 
   background-color: var(--maru-accent);
 
@@ -1259,7 +1259,7 @@
 
 }
 
-#app-mount .radioGroupOption__64e61[data-selected] :is(.outerRadioBase__64e61, .outerRadioFill__64e61) {
+#app-mount .radioGroupOption_oJuRbG[data-selected] :is(.outerRadioBase_oJuRbG, .outerRadioFill_oJuRbG) {
 
   fill: var(--maru-accent);
 
@@ -1269,7 +1269,7 @@
 
    Scope the structural check to the indicator; no settings-tree scanning. */
 
-#app-mount .switchIndicator_a28278:has(> .thumb_a28278[style="left: 24px;"]) {
+#app-mount .switchIndicator_9AraPt:has(> .thumb_9AraPt[style="left: 24px;"]) {
 
   background-color: var(--maru-accent);
 
@@ -1283,7 +1283,7 @@
 
 #app-mount .bar_a562c8 .barFill_a562c8,
 
-#app-mount .selectedProgressBar__5537c {
+#app-mount .selectedProgressBar_HVkOMa {
 
   background-color: var(--maru-accent);
 
@@ -1291,49 +1291,45 @@
 
 #app-mount .eventStatusBrand__08773,
 
-#app-mount :is(.standardSidebarView__23e6b, .sidebar__409aa, .content_e9e3ed) .item_aa8da2.selected_aa8da2 {
+#app-mount :is(.standardSidebarView_jnk11m, .sidebar_cR4ic2, .content_3Rvb29) .item_6zZYhF.selected_6zZYhF {
 
   color: var(--maru-accent);
 
 }
 
-/* Local Maru Twitch/Kick/YTMD components expose no root class. All three
+/* Current native activity cards expose stable Twitch/Kick roots and YTMD card hooks.
+   Keep native semantic tokens and the shared glass backdrop; scope every hook
+   to the bottom panel stack and preserve Twitch -> Kick -> YTMD ordering. */
 
-   render an animated grid > clip div > card, verified in their local source.
-
-   Restrict the style marker to direct panel children; do not scan the app. */
-
-#app-mount .panels__5e434 > div {
+#app-mount .panels_pog62O > div {
 
   order: 35;
 
 }
 
-#app-mount .panels__5e434 > div[style*="grid-template-rows:"],
+#app-mount .panels_pog62O > div:has(> div > .vc-ytmd-card),
 
-#app-mount .panels__5e434 > #vc-spotify-player {
+#app-mount .panels_pog62O > #vc-spotify-player {
 
   order: 30;
 
 }
 
-#app-mount .panels__5e434 > div[style*="grid-template-rows:"] > div > div {
+#app-mount .panels_pog62O :is(.vc-twitch-card, .vc-kick-card, .vc-ytmd-card) {
 
   background-color: transparent !important;
 
 }
 
-/* Distinguish the two unclassed stream panels using their persistent link,
+/* Stable stream root hooks work with optional/missing avatars and links. */
 
-   which remains present even when the optional avatar image is missing. */
-
-#app-mount .panels__5e434 > div:has([role="link"][title$=" on Twitch"]) {
+#app-mount .panels_pog62O > .vc-twitch-panel {
 
   order: 10;
 
 }
 
-#app-mount .panels__5e434 > div:has([role="link"][title$=" on Kick"]) {
+#app-mount .panels_pog62O > .vc-kick-panel {
 
   order: 20;
 
@@ -1341,23 +1337,23 @@
 
 /* Discord's native activity host also renders non-game content. Only its game
    renderer supplies this icon wrapper; retain DOM order within each category. */
-#app-mount .panels__5e434 > .activityPanel__5e434:has([class*="gameIconWrapper_"]) {
+#app-mount .panels_pog62O > .activityPanel_pog62O:has([class*="gameIconWrapper_"]) {
   order: 22;
 }
 
 /* The edge above Voice Connected belongs to the preceding activity card.
    Keep its border width so card geometry and disconnected styling are unchanged. */
-#app-mount .panels__5e434:has(.container_e131a9) > .activityPanel__5e434 {
+#app-mount .panels_pog62O:has(.container_9U6LUN) > .activityPanel_pog62O {
   border-bottom-color: transparent;
 }
 
-#app-mount .panels__5e434 > .container_e131a9 {
+#app-mount .panels_pog62O > .container_9U6LUN {
 
   order: 40;
 
 }
 
-#app-mount .panels__5e434 > .container__37e49 {
+#app-mount .panels_pog62O > .container_g6VwXp {
 
   order: 50;
 
@@ -1369,7 +1365,7 @@
 
 /* MaruActivityPanel shares the activity stack's existing glass backdrop;
    keep its approved layout and avoid adding a second blur layer. */
-#app-mount .panels__5e434 > .maru-activity-panel {
+#app-mount .panels_pog62O > .maru-activity-panel {
 
   background: transparent;
 
@@ -1386,7 +1382,7 @@
 }
 
 /* Remove Discord's inset ping-icon edge artifact. */
-#app-mount .panels__5e434 [class*="clickablePing_"] > svg {
+#app-mount .panels_pog62O [class*="clickablePing_"] > svg {
 
   box-shadow: none !important;
 
@@ -1409,7 +1405,7 @@
 
   border-color: var(--maru-media-knob-color) !important;
 
-  box-shadow: var(--maru-media-knob-glow) !important;
+  box-shadow: var(--maru-media-knob-glow);
 
 }
 
@@ -1417,18 +1413,18 @@
 
    Keep these child relations in sync with PlayerComponent.tsx, not style text. */
 
-#app-mount .panels__5e434 [role="slider"][aria-label="Playback position"] > div:first-child > div {
+#app-mount .panels_pog62O [role="slider"][aria-label="Playback position"] > div:first-child > div {
 
-  background-color: var(--maru-media-progress-color) !important;
-  box-shadow: var(--maru-media-progress-glow) !important;
+  background-color: var(--maru-media-progress-color);
+  box-shadow: var(--maru-media-progress-glow);
 
 }
 
-#app-mount .panels__5e434 [role="slider"][aria-label="Playback position"] > div:last-child {
+#app-mount .panels_pog62O [role="slider"][aria-label="Playback position"] > div:last-child {
 
-  background-color: var(--maru-media-knob-color) !important;
+  background-color: var(--maru-media-knob-color);
 
-  box-shadow: var(--maru-media-knob-glow) !important;
+  box-shadow: var(--maru-media-knob-glow);
 
 }
 
@@ -1478,23 +1474,23 @@
 
 }
 
-#app-mount .listItem__650eb:has(> .guildSeparator__252b6) {
+#app-mount .listItem_rwEpIL:has(> .guildSeparator_3WHVfy) {
 
   display: none;
 
 }
 
-#app-mount [data-list-id="guildsnav"] .wrapper__58105 > .item__58105 {
+#app-mount [data-list-id="guildsnav"] .wrapper__o8_Xq > .item__o8_Xq {
 
   display: none !important;
 
 }
 
-#app-mount [data-list-id="guildsnav"] :is(.blobContainer_e5445c,
+#app-mount [data-list-id="guildsnav"] :is(.blobContainer_IaPwK5,
 
-  .wrapper_cc5dd2, .wrapper__6e9f8, .childWrapper__6e9f8, .icon__6e9f8,
+  .wrapper_hqZPsU, .wrapper_JJ-hgR, .childWrapper_JJ-hgR, .icon_JJ-hgR,
 
-  .tree_ef3116, [data-list-item-id*="home" i], [data-list-item-id*="favorites" i]) {
+  .tree_5dqHTG, [data-list-item-id*="home" i], [data-list-item-id*="favorites" i]) {
 
   border: 0 !important;
 
@@ -1504,7 +1500,7 @@
 
 }
 
-#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper__6e9f8 {
+#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper_JJ-hgR {
 
   position: relative;
 
@@ -1512,13 +1508,13 @@
 
 }
 
-#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper__6e9f8 svg {
+#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper_JJ-hgR svg {
 
   display: none;
 
 }
 
-#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper__6e9f8::before {
+#app-mount [data-list-id="guildsnav"] [data-list-item-id*="favorites" i] .childWrapper_JJ-hgR::before {
 
   content: "";
 
@@ -1542,9 +1538,9 @@
    header-only horizontal margins and 4px nudge shifted this row away from the
    servers and utilities; shared slots now determine its horizontal position. */
 
-#app-mount [data-list-id="guildsnav"] :is(.tutorialContainer__1f388,
+#app-mount [data-list-id="guildsnav"] :is(.tutorialContainer_1IyMuq,
 
-  .listItem__650eb:has([data-list-item-id*="favorites" i])) {
+  .listItem_rwEpIL:has([data-list-item-id*="favorites" i])) {
 
   margin-block: 0 var(--maru-home-favorites-bottom-margin);
 
@@ -1562,13 +1558,13 @@
 
    generated fullscreen app layer, or positioning changes to the controls. */
 
-#app-mount .scrim__40128 {
+#app-mount .scrim_od1dl1 {
 
   background: transparent;
 
 }
 
-#app-mount .carouselModal_d3a6f0 {
+#app-mount .carouselModal_7QK1F9 {
 
   background: rgba(0, 0, 0, 0.48);
 
@@ -1578,11 +1574,11 @@
 
    broad suppression rule's defensive display/visibility/opacity restoration. */
 
-#app-mount .panels__5e434 > .wrapper__0d616,
+#app-mount .panels_pog62O > .wrapper_jdr5pz,
 
 #app-mount .wrapper_f528aa,
 
-#app-mount .upsellContainer__5997d {
+#app-mount .upsellContainer_vJa-rc {
 
   display: none;
 
@@ -1597,12 +1593,12 @@
    No app-wide :has() ancestor scan. */
 #app-mount [class*="selectDropdown_"],
 #app-mount .popout__3f413,
-#app-mount .popout_a16aea {
+#app-mount .popout_uFkqU2 {
   background-color: rgba(0, 0, 0, 0.75) !important;
 }
 
 /* Server/UI tooltips: immediate translucent fill with no dedicated blur. */
-#app-mount .tooltip_fa450d {
+#app-mount .tooltip_ZDdyhE {
   background: rgba(0, 0, 0, 0.75) !important;
   background-color: rgba(0, 0, 0, 0.75) !important;
   backdrop-filter: none !important;
@@ -1610,7 +1606,7 @@
 }
 
 /* Match Translucence: omit Discord's separate SVG caret entirely. */
-#app-mount .caret__0b5f9 {
+#app-mount .caret_q722L8 {
   display: none !important;
 }
 
@@ -1624,7 +1620,7 @@
 
    ============================================================================ */
 
-#app-mount .sidebarList__5e434 {
+#app-mount .sidebarList_pog62O {
 
   position: relative;
 
@@ -1632,7 +1628,7 @@
 
 }
 
-#app-mount .sidebarList__5e434::before {
+#app-mount .sidebarList_pog62O::before {
 
   content: "";
 
@@ -1659,7 +1655,7 @@
    Tint only: the shared wallpaper layer owns the persistent blur.
    ============================================================================ */
 
-#app-mount .container__8cb2e {
+#app-mount .container_uTMZTY {
   background: var(--naat-glass-modal) !important;
   background-color: var(--naat-glass-modal) !important;
   background-image: none !important;
@@ -1667,8 +1663,8 @@
   -webkit-backdrop-filter: none !important;
 }
 
-#app-mount .container__8cb2e > .header__06f80,
-#app-mount .container__8cb2e > .scroller__376cb {
+#app-mount .container_uTMZTY > .header_LSviKk,
+#app-mount .container_uTMZTY > .scroller__376cb {
   background: transparent !important;
   background-color: transparent !important;
   background-image: none !important;
@@ -1728,21 +1724,21 @@ a[data-list-item-id^="private-channels-uid_"]
 }
 
 /* Server Settings navigation */
-#app-mount .standardSidebarView__23e6b
-  .side_aa8da2
-  .item_aa8da2:not(.selected_aa8da2):not(.active_aa8da2) {
+#app-mount .standardSidebarView_jnk11m
+  .side_6zZYhF
+  .item_6zZYhF:not(.selected_6zZYhF):not(.active_aa8da2) {
   color: var(--maru-ui-text-color, #e2e2e2) !important;
 }
 
 /* Server Settings category headings */
-#app-mount .standardSidebarView__23e6b
-  .side_aa8da2
-  .header_aa8da2
+#app-mount .standardSidebarView_jnk11m
+  .side_6zZYhF
+  .header_6zZYhF
   [class*="eyebrow_"] {
   color: var(--maru-ui-muted-text-color, #e2e2e2) !important;
 }
 
-.hasThread_c19a55::after {
+.hasThread_2i8Bfm::after {
     display: none !important;
 }
 
@@ -1757,8 +1753,301 @@ a[data-list-item-id^="private-channels-uid_"]
   mix-blend-mode: normal !important;
 }
 /* Prevent Discord Server Themes from painting the guild tree. */
-#app-mount .wrapper_ef3116 > .tree_ef3116 {
+#app-mount .wrapper_5dqHTG > .tree_5dqHTG {
   background: transparent !important;
   background-color: transparent !important;
   background-image: none !important;
+}
+
+/* Shared entry behavior: defined once here so official, legacy, and Hybrid
+   entries inherit identical quest suppression and channel/composer clipping. */
+/* Hide Discord quest / promotional bar */
+#app-mount [data-testid="quest-bar-container"] {
+    display: none !important;
+}
+
+/* stop chat content from rendering underneath the composer */
+#app-mount .messagesWrapper_8AE1Qq {
+    clip-path: inset(0 0 16px 0);
+}
+
+/* DM list — Discord dynamically resizes the viewport;
+   this only removes the remaining overlap. */
+#app-mount [data-list-id^="private-channels-"] {
+    clip-path: inset(0 0 16px 0);
+}
+
+/* Server channel list — same dynamic behavior, different seam correction. */
+#app-mount #channels {
+    clip-path: inset(0 0 12px 0);
+}
+
+/* Existing November paint repairs are shared NAGT behavior.
+   Preserve exact native scopes; no new surface coverage is introduced. */
+/* November frontend: the guild nav is nested inside the sidebar. Native
+   refresh-fast-follow paint would otherwise cover the supplied sidebar tint.
+   Preserve that tint through this exact nested rail; do not tint it twice. */
+#app-mount .content_pog62O > .sidebar_pog62O > nav.guilds_pog62O {
+  background-color: transparent;
+}
+
+/* Native custom-theme frame paint is more specific than the embedded base.
+   Keep the supplied transparency and wallpaper visible without another blur. */
+#app-mount .bg_Fd0FEH {
+  background: var(--theme-transparency);
+}
+
+/* Shared media behavior recovered from the latest working Hybrid.
+   Personal palette and timing values stay in the entry customization panel. */
+/* ==========================================================
+   MARU MEDIA SLIDERS — RGB GRADIENT GLOW
+   ========================================================== */
+
+@property --maru-media-glow-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+/* Playback bar gradient movement */
+@keyframes maru-media-glow-flow {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+
+/* Media knob gradient rotation */
+@keyframes maru-media-glow-orbit {
+  from {
+    --maru-media-glow-angle: 0deg;
+  }
+  to {
+    --maru-media-glow-angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* Disable original static shadows */
+  #app-mount #vc-spotify-player
+  [role="slider"] [class*="grabber"],
+
+  #app-mount #vc-spotify-progress-bar
+  [class*="slider"] [class*="barFill"],
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:last-child,
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:first-child > div {
+    box-shadow: none !important;
+  }
+
+  /* Shared glow layer */
+  #app-mount #vc-spotify-player
+  [role="slider"] [class*="grabber"]::after,
+
+  #app-mount #vc-spotify-progress-bar
+  [class*="slider"] [class*="barFill"]::after,
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:last-child::after,
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:first-child > div::after {
+    content: "";
+    position: absolute;
+    inset: calc(-1 * var(--maru-media-element-glow-spread));
+    padding: var(--maru-media-element-glow-spread);
+    border-radius: 999px;
+    pointer-events: none;
+
+    background-origin: content-box;
+    background-clip: content-box;
+    background-repeat: no-repeat;
+
+    filter: blur(calc(var(--maru-media-element-glow-spread) * 0.65));
+    opacity: var(--maru-media-glow-opacity);
+
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+
+  /* FLOWING PLAYBACK BAR */
+  #app-mount #vc-spotify-progress-bar
+  [class*="slider"] [class*="barFill"]::after,
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:first-child > div::after {
+    --maru-media-element-glow-spread: var(--maru-media-bar-glow-spread);
+    background-image: linear-gradient(
+      90deg,
+      var(--maru-media-glow-color-1) 0%,
+      var(--maru-media-glow-color-2) 10%,
+      var(--maru-media-glow-color-3) 20%,
+      var(--maru-media-glow-color-4) 30%,
+      var(--maru-media-glow-color-5) 40%,
+      var(--maru-media-glow-color-1) 50%,
+      var(--maru-media-glow-color-2) 60%,
+      var(--maru-media-glow-color-3) 70%,
+      var(--maru-media-glow-color-4) 80%,
+      var(--maru-media-glow-color-5) 90%,
+      var(--maru-media-glow-color-1) 100%
+    );
+
+    background-size: 200% 100%;
+
+    animation: maru-media-glow-flow
+      var(--maru-media-bar-glow-duration) linear infinite;
+  }
+
+  /* ROTATING MEDIA KNOB */
+  #app-mount #vc-spotify-player
+  [role="slider"] [class*="grabber"]::after,
+
+  #app-mount .panels_pog62O
+  [role="slider"][aria-label="Playback position"] > div:last-child::after {
+    --maru-media-element-glow-spread: var(--maru-media-knob-glow-spread);
+    background-image: conic-gradient(
+      from var(--maru-media-glow-angle),
+      var(--maru-media-glow-color-1),
+      var(--maru-media-glow-color-2),
+      var(--maru-media-glow-color-3),
+      var(--maru-media-glow-color-4),
+      var(--maru-media-glow-color-5),
+      var(--maru-media-glow-color-1)
+    );
+
+    animation: maru-media-glow-orbit
+      var(--maru-media-knob-glow-duration) linear infinite;
+  }
+}
+
+/* Anchor the animated glow to the elapsed playback fill */
+#app-mount #vc-spotify-progress-bar
+[class*="slider"] [class*="barFill"],
+
+#app-mount .panels_pog62O
+[role="slider"][aria-label="Playback position"] > div:first-child > div {
+  contain: layout;
+}
+
+/* ============================================================================
+   SHARED SHOP, VOICE AND DEVTOOLS GLASS
+   Consolidated from the user-tested coverage rules. Structural paint only;
+   the existing shared wallpaper layer continues to own persistent blur.
+   ============================================================================ */
+
+/* Featured and Orbs: leave promotional/product artwork and preview layers intact. */
+#app-mount .shopViewWrapper_Mqg79R,
+#app-mount .shopViewWrapper_Mqg79R .shopContainer_XBXDcd,
+#app-mount .shopViewWrapper_Mqg79R .shop_XBXDcd {
+  background-color: transparent !important;
+}
+
+/* Browse filters: retain their layout and controls without native panel boxes. */
+#app-mount :is(
+  .filterOverlay_4Qm5zV,
+  .filterOverlayContent_4Qm5zV,
+  .filterBar_sO1rm5,
+  .filterSection_sO1rm5
+) {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Shared Game Shop shell and navigation, independent of the selected game. */
+#app-mount .container_Og3lGk.standalone_Og3lGk {
+  background: transparent !important;
+}
+
+#app-mount .standalone_Og3lGk > [class*="headerContainer_"] {
+  background: transparent !important;
+}
+
+/* Hero/background artwork stays intact: clear only these structural fill colors. */
+#app-mount .standalone_Og3lGk :is(
+  [class^="backgroundContainer_"],
+  [class*=" backgroundContainer_"],
+  [class^="heroContainer_"],
+  [class*=" heroContainer_"]
+) {
+  background-color: transparent !important;
+}
+
+/* Shared private/server call surfaces; video and participant content are untouched. */
+#app-mount .wrapper_hbKzX7,
+#app-mount .callContainer_hbKzX7,
+#app-mount .callContainer_hbKzX7 .root_rTsZa_ {
+  background-color: transparent !important;
+}
+
+/* Empty voice state: clear the structural fill and hide its decorative gradient.
+   Visibility preserves the gradient element's existing layout footprint. */
+#app-mount .callContainer_hbKzX7 .container_mBjXoo {
+  background-color: transparent !important;
+}
+
+#app-mount .callContainer_hbKzX7 .container_mBjXoo .pulseGradient_BUFBam {
+  visibility: hidden !important;
+}
+
+/* Internal DevTools uses the same public transparency control as the application. */
+#app-mount .container_6EXS-A[data-app-right-panel="true"] {
+  background: var(--theme-transparency) !important;
+}
+
+/* Scoped structural surfaces only: retain native row/control interaction states. */
+#app-mount .container_6EXS-A :is(
+  .sidebarContent_6EXS-A,
+  .headerBar_Jtnpgj,
+  .tabBarContainer_Jtnpgj,
+  .tabBar_Jtnpgj,
+  .menu_Jtnpgj,
+  .panel_Jtnpgj,
+  .toolbar_6ew4r1,
+  .tableContainer_Jtnpgj,
+  thead,
+  th,
+  [role="columnheader"],
+  [class^="tableHeader_"],
+  [class*=" tableHeader_"]
+) {
+  background: transparent !important;
+}
+
+/* Remove native outer framing without changing the panel's dock/resize geometry. */
+#app-mount .container_6EXS-A[data-app-right-panel="true"],
+#app-mount .container_6EXS-A .sidebarContent_6EXS-A {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* The invisible resize handle keeps its original hit target and layout. */
+#app-mount .container_6EXS-A .resizeHandle_6EXS-A {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Header gradient removal is confined to DevTools, not other Discord headers. */
+#app-mount .container_6EXS-A .children_ybUK7Z::after {
+  display: none !important;
+}
+
+/* Use Discord's existing shared divider token rather than a Hybrid shell control.
+   Its native value may vary; the fallback retains the tested 11% white edge. */
+#app-mount .container_6EXS-A :is(
+  .headerBar_Jtnpgj,
+  .tabBarContainer_Jtnpgj,
+  .tabBar_Jtnpgj
+) {
+  border-color: var(--border-subtle, rgba(255, 255, 255, 0.11)) !important;
+  box-shadow: none !important;
 }
