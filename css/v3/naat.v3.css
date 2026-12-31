@@ -1335,10 +1335,11 @@
 
 }
 
-/* Discord's native activity host also renders non-game content. Only its game
-   renderer supplies this icon wrapper; retain DOM order within each category. */
+/* The game icon wrapper is present even for "Not Sharing" games; leave other
+   native application activity untouched. Keep games below media and voice,
+   immediately before the account panel (50), retaining DOM order among games. */
 #app-mount .panels_pog62O > .activityPanel_pog62O:has([class*="gameIconWrapper_"]) {
-  order: 22;
+  order: 45;
 }
 
 /* The edge above Voice Connected belongs to the preceding activity card.
