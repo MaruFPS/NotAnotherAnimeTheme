@@ -1374,7 +1374,7 @@
 
 #app-mount #vc-spotify-player {
 
-  --vc-spotify-green: var(--maru-accent);
+
 
   background-color: transparent;
 
@@ -1388,47 +1388,6 @@
   box-shadow: none !important;
 
 }
-/* Match Spotify's current slider structure without depending on generated hashes. */
-
-#app-mount #vc-spotify-progress-bar [class*="slider"] > div:has(> [class*="barFill"]) {
-  overflow: visible !important;
-}
-#app-mount #vc-spotify-progress-bar [class*="slider"] [class*="barFill"] {
-
-  background-color: var(--maru-media-progress-color);
-  box-shadow: var(--maru-media-progress-glow);
-
-}
-
-#app-mount #vc-spotify-player [role="slider"] [class*="grabber"] {
-
-  background-color: var(--maru-media-knob-color) !important;
-
-  border-color: var(--maru-media-knob-color) !important;
-
-  box-shadow: var(--maru-media-knob-glow);
-
-}
-
-/* YTMD's accessible slider contains track > fill, then a sibling thumb.
-
-   Keep these child relations in sync with PlayerComponent.tsx, not style text. */
-
-#app-mount .panels_pog62O [role="slider"][aria-label="Playback position"] > div:first-child > div {
-
-  background-color: var(--maru-media-progress-color);
-  box-shadow: var(--maru-media-progress-glow);
-
-}
-
-#app-mount .panels_pog62O [role="slider"][aria-label="Playback position"] > div:last-child {
-
-  background-color: var(--maru-media-knob-color);
-
-  box-shadow: var(--maru-media-knob-glow);
-
-}
-
 /* Personal UI from the integrated section of Maru_Hybrid.theme.css.
 
    Keep the final outline-disable, not the superseded ring sizing above it. */
@@ -1798,11 +1757,12 @@ a[data-list-item-id^="private-channels-uid_"]
   background: var(--theme-transparency);
 }
 
-/* Shared media behavior recovered from the latest working Hybrid.
-   Personal palette and timing values stay in the entry customization panel. */
-/* ==========================================================
-   MARU MEDIA SLIDERS — RGB GRADIENT GLOW
-   ========================================================== */
+/* Shared NAAT music behavior. Replace legacy music rules; do not layer over an old backend. */
+@property --maru-music-styling {
+  syntax: "on | off";
+  inherits: true;
+  initial-value: on;
+}
 
 @property --maru-media-glow-angle {
   syntax: "<angle>";
@@ -1810,133 +1770,120 @@ a[data-list-item-id^="private-channels-uid_"]
   initial-value: 0deg;
 }
 
-/* Playback bar gradient movement */
 @keyframes maru-media-glow-flow {
-  from {
-    background-position: 100% 50%;
-  }
-  to {
-    background-position: 0% 50%;
-  }
+  from { background-position: 100% 50%; }
+  to { background-position: 0% 50%; }
 }
 
-/* Media knob gradient rotation */
 @keyframes maru-media-glow-orbit {
-  from {
-    --maru-media-glow-angle: 0deg;
+  from { --maru-media-glow-angle: 0deg; }
+  to { --maru-media-glow-angle: 360deg; }
+}
+
+/* Style queries require no layout containment or JavaScript. */
+@container style(--maru-music-styling: on) {
+  #app-mount #vc-spotify-player { --vc-spotify-green: var(--maru-accent); }
+
+  #app-mount :is(
+    #vc-spotify-progress-bar [class*="bar_"],
+    :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="bar_"]
+  ):has(> [class*="barFill_"]) {
+    overflow: visible !important;
   }
-  to {
-    --maru-media-glow-angle: 360deg;
+
+  #app-mount :is(
+    #vc-spotify-progress-bar [class*="barFill_"],
+    .vc-ytmd-card .vc-ytmd-progress-fill,
+    :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="barFill_"]
+  ) {
+    background-color: var(--maru-media-progress-color, var(--interactive-icon-active)) !important;
+    box-shadow: var(--maru-media-progress-glow, none);
+    contain: layout;
+  }
+
+  #app-mount :is(
+    #vc-spotify-player [role="slider"] [class*="grabber_"],
+    .vc-ytmd-card .vc-ytmd-progress-thumb,
+    :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="grabber_"]
+  ) {
+    background-color: var(--maru-media-knob-color, var(--interactive-icon-active)) !important;
+    border-color: var(--maru-media-knob-color, var(--interactive-icon-active)) !important;
+    box-shadow: var(--maru-media-knob-glow, none);
+  }
+
+  @container style(--maru-media-track-color) {
+    #app-mount :is(
+      #vc-spotify-progress-bar [class*="bar_"],
+      .vc-ytmd-card .vc-ytmd-progress-track,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="bar_"]
+    ):not([class*="barFill_"]) { background-color: var(--maru-media-track-color) !important; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #app-mount :is(
+      #vc-spotify-progress-bar [class*="barFill_"],
+      .vc-ytmd-card .vc-ytmd-progress-fill,
+      #vc-spotify-player [role="slider"] [class*="grabber_"],
+      .vc-ytmd-card .vc-ytmd-progress-thumb,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) :is([class*="barFill_"], [class*="grabber_"])
+    ) {
+      box-shadow: none !important;
+    }
+
+    #app-mount :is(
+      #vc-spotify-progress-bar [class*="barFill_"],
+      .vc-ytmd-card .vc-ytmd-progress-fill,
+      #vc-spotify-player [role="slider"] [class*="grabber_"],
+      .vc-ytmd-card .vc-ytmd-progress-thumb,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) :is([class*="barFill_"], [class*="grabber_"])
+    )::after {
+      content: "";
+      position: absolute;
+      inset: calc(-1 * var(--maru-media-element-glow-spread));
+      padding: var(--maru-media-element-glow-spread);
+      border-radius: 999px;
+      pointer-events: none;
+      background-origin: content-box;
+      background-clip: content-box;
+      background-repeat: no-repeat;
+      filter: blur(calc(var(--maru-media-element-glow-spread) * 0.65));
+      opacity: var(--maru-media-glow-opacity, 100%);
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+
+    #app-mount :is(
+      #vc-spotify-progress-bar [class*="barFill_"],
+      .vc-ytmd-card .vc-ytmd-progress-fill,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="barFill_"]
+    )::after {
+      --maru-media-element-glow-spread: var(--maru-media-bar-glow-spread, 5px);
+      background-image: linear-gradient(90deg,
+        var(--maru-media-glow-color-1) 0%, var(--maru-media-glow-color-2) 10%,
+        var(--maru-media-glow-color-3) 20%, var(--maru-media-glow-color-4) 30%,
+        var(--maru-media-glow-color-5) 40%, var(--maru-media-glow-color-1) 50%,
+        var(--maru-media-glow-color-2) 60%, var(--maru-media-glow-color-3) 70%,
+        var(--maru-media-glow-color-4) 80%, var(--maru-media-glow-color-5) 90%,
+        var(--maru-media-glow-color-1) 100%);
+      background-size: 200% 100%;
+      animation: maru-media-glow-flow var(--maru-media-bar-glow-duration, 5s) linear infinite;
+    }
+
+    #app-mount :is(
+      #vc-spotify-player [role="slider"] [class*="grabber_"],
+      .vc-ytmd-card .vc-ytmd-progress-thumb,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) [class*="grabber_"]
+    )::after {
+      --maru-media-element-glow-spread: var(--maru-media-knob-glow-spread, 5px);
+      background-image: conic-gradient(from var(--maru-media-glow-angle),
+        var(--maru-media-glow-color-1), var(--maru-media-glow-color-2),
+        var(--maru-media-glow-color-3), var(--maru-media-glow-color-4),
+        var(--maru-media-glow-color-5), var(--maru-media-glow-color-1));
+      animation: maru-media-glow-orbit var(--maru-media-knob-glow-duration, 5s) linear infinite;
+    }
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-
-  /* Disable original static shadows */
-  #app-mount #vc-spotify-player
-  [role="slider"] [class*="grabber"],
-
-  #app-mount #vc-spotify-progress-bar
-  [class*="slider"] [class*="barFill"],
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:last-child,
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:first-child > div {
-    box-shadow: none !important;
-  }
-
-  /* Shared glow layer */
-  #app-mount #vc-spotify-player
-  [role="slider"] [class*="grabber"]::after,
-
-  #app-mount #vc-spotify-progress-bar
-  [class*="slider"] [class*="barFill"]::after,
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:last-child::after,
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:first-child > div::after {
-    content: "";
-    position: absolute;
-    inset: calc(-1 * var(--maru-media-element-glow-spread));
-    padding: var(--maru-media-element-glow-spread);
-    border-radius: 999px;
-    pointer-events: none;
-
-    background-origin: content-box;
-    background-clip: content-box;
-    background-repeat: no-repeat;
-
-    filter: blur(calc(var(--maru-media-element-glow-spread) * 0.65));
-    opacity: var(--maru-media-glow-opacity);
-
-    mask:
-      linear-gradient(#000 0 0) content-box,
-      linear-gradient(#000 0 0);
-    mask-composite: exclude;
-  }
-
-  /* FLOWING PLAYBACK BAR */
-  #app-mount #vc-spotify-progress-bar
-  [class*="slider"] [class*="barFill"]::after,
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:first-child > div::after {
-    --maru-media-element-glow-spread: var(--maru-media-bar-glow-spread);
-    background-image: linear-gradient(
-      90deg,
-      var(--maru-media-glow-color-1) 0%,
-      var(--maru-media-glow-color-2) 10%,
-      var(--maru-media-glow-color-3) 20%,
-      var(--maru-media-glow-color-4) 30%,
-      var(--maru-media-glow-color-5) 40%,
-      var(--maru-media-glow-color-1) 50%,
-      var(--maru-media-glow-color-2) 60%,
-      var(--maru-media-glow-color-3) 70%,
-      var(--maru-media-glow-color-4) 80%,
-      var(--maru-media-glow-color-5) 90%,
-      var(--maru-media-glow-color-1) 100%
-    );
-
-    background-size: 200% 100%;
-
-    animation: maru-media-glow-flow
-      var(--maru-media-bar-glow-duration) linear infinite;
-  }
-
-  /* ROTATING MEDIA KNOB */
-  #app-mount #vc-spotify-player
-  [role="slider"] [class*="grabber"]::after,
-
-  #app-mount .panels_pog62O
-  [role="slider"][aria-label="Playback position"] > div:last-child::after {
-    --maru-media-element-glow-spread: var(--maru-media-knob-glow-spread);
-    background-image: conic-gradient(
-      from var(--maru-media-glow-angle),
-      var(--maru-media-glow-color-1),
-      var(--maru-media-glow-color-2),
-      var(--maru-media-glow-color-3),
-      var(--maru-media-glow-color-4),
-      var(--maru-media-glow-color-5),
-      var(--maru-media-glow-color-1)
-    );
-
-    animation: maru-media-glow-orbit
-      var(--maru-media-knob-glow-duration) linear infinite;
-  }
-}
-
-/* Anchor the animated glow to the elapsed playback fill */
-#app-mount #vc-spotify-progress-bar
-[class*="slider"] [class*="barFill"],
-
-#app-mount .panels_pog62O
-[role="slider"][aria-label="Playback position"] > div:first-child > div {
-  contain: layout;
-}
 
 /* ============================================================================
    SHARED SHOP, VOICE AND DEVTOOLS GLASS
