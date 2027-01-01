@@ -8,7 +8,7 @@
 * @updateUrl https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/NotAnotherGlassTheme.theme.css
 */
 
-@import url("https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/build/v3/naat.v3.css?v=48f9c1eaf650");
+@import url("https://raw.githubusercontent.com/MaruFPS/NotAnotherAnimeTheme/maru-glass/build/v3/naat.v3.css?v=a6093e697bb8");
 
 /*
   To make editing this theme easier I recommend using Notepad++
@@ -238,6 +238,9 @@
 
   /* Base music styling: on or off; independent of glass and MaruPaintEngine. */
   --maru-music-styling: on;
+
+  /* Supported: animated | static | off */
+  --maru-media-glow-mode: animated;
 
   /* Spotify / YTMD scrubber */
   --maru-media-progress-color: rgb(0, 149, 175);

@@ -1764,6 +1764,12 @@ a[data-list-item-id^="private-channels-uid_"]
   initial-value: on;
 }
 
+@property --maru-media-glow-mode {
+  syntax: "animated | static | off";
+  inherits: true;
+  initial-value: animated;
+}
+
 @property --maru-media-glow-angle {
   syntax: "<angle>";
   inherits: false;
@@ -1819,6 +1825,20 @@ a[data-list-item-id^="private-channels-uid_"]
     ):not([class*="barFill_"]) { background-color: var(--maru-media-track-color) !important; }
   }
 
+  @container style(--maru-media-glow-mode: off) {
+    #app-mount :is(
+      #vc-spotify-progress-bar [class*="barFill_"],
+      .vc-ytmd-card .vc-ytmd-progress-fill,
+      #vc-spotify-player [role="slider"] [class*="grabber_"],
+      .vc-ytmd-card .vc-ytmd-progress-thumb,
+      :is(#spotify-album-menu-spotify-volume, #ytmd-album-menu-ytmd-volume) :is([class*="barFill_"], [class*="grabber_"])
+    ) {
+      box-shadow: none !important;
+    }
+  }
+}
+
+@container style(--maru-music-styling: on) and style(--maru-media-glow-mode: animated) {
   @media (prefers-reduced-motion: no-preference) {
     #app-mount :is(
       #vc-spotify-progress-bar [class*="barFill_"],
